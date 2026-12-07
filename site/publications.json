@@ -59,7 +59,9 @@
     "sources": [
       "https://arxiv.org/abs/2605.02586",
       "https://arxiv.org/html/2605.02586v1"
-    ]
+    ],
+    "status": "Under review at IEEE TPAMI",
+    "owner_source": "Review status from the owner-provided CV, 2026-12-07. Public arXiv title and author order retained."
   },
   {
     "id": "duala",
@@ -158,7 +160,9 @@
     "summary": "Token-aware state space modeling is studied for visual domain generalization.",
     "sources": [
       "https://cs.nju.edu.cn/shiyh/pub.html"
-    ]
+    ],
+    "status": "Accepted",
+    "owner_source": "Acceptance confirmed by the owner on 2026-12-07."
   },
   {
     "id": "svc",
@@ -255,6 +259,47 @@
       "https://www.sciencedirect.com/science/article/pii/S0031320325007423",
       "https://cs.nju.edu.cn/shiyh/pub.html"
     ]
+  },
+  {
+    "id": "magical",
+    "title": "Achieving Superior Model Merging via Simple MagiCal Scaling",
+    "year": 2026,
+    "venue_short": "TPAMI",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "topics": [
+      "multimodal",
+      "generalization"
+    ],
+    "summary": "Model merging with MagiCal scaling.",
+    "authors": [
+      {
+        "name": "Yayuan Li"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Zihan Cheng"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Wenbin Li"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "type": "manuscript",
+    "status": "Under review",
+    "selected": false,
+    "links": [],
+    "sources": [],
+    "owner_source": "Owner-provided CV, 2026-12-07. No public paper or code URL supplied."
   },
   {
     "id": "unified-multimodal-survey",
@@ -461,6 +506,43 @@
       "https://arxiv.org/abs/2412.11375",
       "https://cs.nju.edu.cn/shiyh/pub.html"
     ]
+  },
+  {
+    "id": "bits",
+    "title": "BiTS: Multi-scale Autoregressive Image Generation with Mitigated Error Accumulation",
+    "year": 2025,
+    "venue_short": "TIP",
+    "venue": "IEEE Transactions on Image Processing",
+    "topics": [
+      "multimodal"
+    ],
+    "summary": "Multi-scale autoregressive image generation with mitigated error accumulation.",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Shiyin Lu"
+      },
+      {
+        "name": "Xuanpu Zhang"
+      },
+      {
+        "name": "Qing-Guo Chen"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "type": "manuscript",
+    "status": "Under review",
+    "selected": false,
+    "links": [],
+    "sources": [],
+    "owner_source": "Owner-provided CV, 2026-12-07. No public paper or code URL supplied."
   },
   {
     "id": "start",

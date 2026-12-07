@@ -3,12 +3,13 @@
 Personal academic homepage: https://lingeringlight.github.io/
 
 A lightweight, responsive academic site inspired by Minimal Light, with top
-navigation, a persistent profile, selected research, and a searchable full
-publication list.
+navigation, a persistent profile, selected research, and a full publication list
+with research-area filters.
 
 ## Update the website
 
-1. Edit **site/profile.json** for affiliation, news, experience, honors, and service.
+1. Edit **site/profile.json** for affiliation, news, experience, honors, service,
+   research projects, and talent development programs.
 2. Edit **site/publications.json** for papers. The homepage and full publication
    page use the same source. Each entry records its primary sources.
 3. Edit the short biography and section templates in **scripts/build_site.py**
@@ -32,8 +33,8 @@ Run the following command from the repository root, then open http://localhost:8
 Routes:
 
 - / — biography, interests, news, selected papers, experience, and honors
-- /publications/ — all papers, with research filters and text search
-- /projects/ — research code and project pages
+- /publications/ — all papers, with research-area filters
+- /projects/ — research projects and talent/innovation programs in text lists
 - /service/ — reviewing and contact information
 - /certificates/ — award certificate gallery, reached through the text-only Honors list
 - /NJU-BrainDecoding/ — preserved research subsite
@@ -45,7 +46,8 @@ Fonts and paper images are hosted locally.
 The confirmed Ph.D. graduation date is June 2026. The subsequent Yuxiu
 postdoctoral appointment is recorded as 2026–Present without inventing an
 appointment month. Honors remain at the bottom of the homepage. University
-emblems are compact, and all paper previews and text covers share a 176 × 118
+and school logos are compact. News and awards are displayed in full without
+disclosure switches. All paper previews and text covers share a 176 × 118
 pixel frame with a venue badge in the upper left.
 
 ## GitHub Pages
@@ -63,8 +65,13 @@ and publications.md have been replaced by generated HTML.
 
 Publication status, author ordering, and links are based on public paper,
 publisher, conference, and university records, retained in
-**site/publications.json**. Preprints are marked explicitly. START++ links to
+**site/publications.json**, supplemented by the owner's 2026-12-07 CV and
+acceptance confirmation. Preprints and manuscripts under review are marked
+explicitly. Manuscripts without public URLs are displayed without invented
+paper or code links. START++ links to
 its university publication record until a primary paper URL is verified.
 
 Paper image provenance is recorded in **site/asset_sources.json**.
+School logo provenance is recorded in **site/affiliation_sources.json**.
+CSS and JavaScript URLs include content hashes to refresh stale browser caches.
 See **THIRD_PARTY_NOTICES.md** for design, font, and image attribution.

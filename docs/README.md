@@ -1,40 +1,63 @@
 # Preview and validation
 
-This revision applies the 2026-12-07 handoff to main commit
-5df8f9324061fca2559a2a68c72b696437f2ded6 and the user's subsequent confirmations.
+This refinement is based on main commit ff7c2fd75591e5bff5dec2d7a23ad582808ceb92
+and the owner's 2026-12-07 CV and follow-up instructions.
 
-- Ph.D. graduation: June 2026; subsequent Yuxiu postdoctoral appointment at Nanjing University.
-- Shared data generates 16 publications and 7 selected papers; the two preprints remain labelled.
-- Uniform 176 × 118 paper frames and top-left venue labels on the homepage and publication page.
-- Compact 24 × 28 university emblems; text-only Honors at the bottom of the homepage.
-- Five certificate images are on the separate /certificates/ page, linked by award names.
-- NJU-BrainDecoding and all unmodified repository paths are preserved.
+## Changes
 
-## Browser checks
+- All 17 news items and 13 honors are directly visible; there are no Earlier disclosures.
+- Compact university and school marks identify postdoctoral and degree affiliations.
+  NJU uses its official Computer Science emblem; USTC uses its official school wordmark.
+- The publication search input and keyword matching are removed; area filters remain.
+- Projects now contains 3 talent/innovation programs and 9 funded research project
+  participation entries, in plain text lists. No paper/code cards are shown there.
+- CV-supplied project dates and student roles are retained. Stale ongoing/completed
+  labels are omitted; no PI role is inferred for talent programs or participation.
+- START++ is explicitly Accepted at TPAMI. BiTS and MagiCal are added as manuscripts
+  Under review, with their CV-supplied target venues. StableMind retains its verified
+  public title and links, with the owner-supplied TPAMI review status added.
+- The paper led by Ze Peng about catastrophic forgetting is not included. The ICML
+  work led by Yayuan Li, with Ze Peng as a coauthor, remains in the verified record.
+- Public primary sources retain precedence for already verified paper titles,
+  author order, years, and links where the CV has older metadata.
+- Ph.D. graduation remains June 2026, followed by the NJU Yuxiu appointment. Education
+  and reviewer years are supplemented from the supplied CV. Private phone/WeChat
+  details are not added to the public website.
+- Existing NJU-BrainDecoding and all unrelated repository paths are preserved.
 
-- Homepage and publications: no horizontal overflow at 375, 390, 768 and 1440 CSS pixels.
-- All five main routes checked at phone width; projects and service navigation checked on desktop.
-- Mobile menu: open, Escape, close after navigating.
-- Experience anchor remains below the sticky header.
-- Publication filters: Brain Decoding 2, Large Multimodal Models 4, Domain Generalization 13; topics overlap.
-- Search by title, author and year, empty state, clearing and URL restoration passed.
-- Award-name navigation reaches the corresponding certificate anchor.
-- No browser JavaScript errors were recorded.
+## Desktop and phone layouts
 
-## Build and links
+All five main routes were inspected at 375, 768, and 1440 CSS pixels, and key
+experience, projects, and publication views at 390 pixels. No horizontal overflow
+was found. University marks are 24 × 28; NJU CS marks are 28 × 28; USTC's wide
+school wordmark is 144 × 28. All paper image and placeholder frames remain 176 × 118.
 
-The generator check validates source data, image source hashes, local files,
-anchors and generated HTML. Node syntax checking passed.
-
-The external HEAD check initially found one 404 code repository
-(RubyHoho/DGeneralization). Its Code button was removed while preserving the
-paper and its sources. The first pass returned 29 successes; two Nanjing
-University pages reject automated HEAD requests but their content was
-independently read through the web browser service. A repeat pass hit transient
-GitHub transport errors, so those 13 repository links were checked separately
-through the connected GitHub API. The official university links are retained.
-
+- [Desktop experience](experience-desktop.jpg)
+- [Phone experience](experience-mobile.jpg)
+- [Desktop projects](projects-desktop.jpg)
+- [Phone projects](projects-mobile.jpg)
+- [Desktop publications](publications-desktop.jpg)
 - [Desktop homepage](home-desktop.jpg)
 - [Phone homepage](home-mobile.jpg)
-- [Desktop publications](publications-desktop.jpg)
-- [External link results](link-checks.json)
+- [Responsive measurements](responsive-checks.json)
+
+## Navigation, filters, and links
+
+Mobile navigation passed opening, Escape, and closing after following a link.
+The Experience anchor is below the sticky header. An award-name link correctly
+reaches /certificates/#national-scholarship-2024. Local pages, image assets, and
+anchor links pass the generator's validation.
+
+Research filters passed: All 18, Brain Decoding 2, Large Multimodal Models 6,
+Domain Generalization 14 (topics overlap). URL topic restoration works. A legacy
+q search parameter is cleared and cannot hide papers. New manuscripts without
+verified public links have plain titles and covers, rather than empty links.
+
+A browser test initially exposed a cached old JavaScript file. Content-hash
+query versions now refresh CSS/JS when their contents change. After reloading
+the versioned assets, the browser error log was empty and all filter/menu checks
+passed. Python build validation and Node JavaScript syntax checks passed.
+
+External research links were unchanged in this refinement; their previous check
+results remain in [link-checks.json](link-checks.json). The two new manuscript
+entries do not add external URLs. School logos were fetched from official sources.

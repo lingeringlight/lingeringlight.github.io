@@ -27,12 +27,7 @@ SELECTED = (
     "stablemind", "duala", "start-plus-plus", "unified-multimodal-survey",
     "start", "seta", "aloft",
 )
-PROJECT_GROUPS = (
-    ("Brain Decoding", ("stablemind", "duala")),
-    ("Large Multimodal Models", ("unified-multimodal-survey",)),
-    ("Domain Generalization", ("start", "seta", "domaindrop", "aloft")),
-)
-PROJECT_NAMES = {
+PAPER_NAMES = {
     "stablemind": "StableMind", "duala": "Duala", "start": "START",
     "seta": "SETA", "aloft": "ALOFT", "domaindrop": "DomainDrop",
     "unified-multimodal-survey": "Unified Multimodal Models",
@@ -97,6 +92,8 @@ def load_content() -> tuple[dict, list[dict], dict]:
         "news": ("date", "text"), "honors": ("year", "title", "detail"),
         "conference_service": ("name", "short", "years"),
         "journal_service": ("name", "short"),
+        "project_programs": ("title", "organization", "year"),
+        "research_projects": ("title", "program", "period", "role"),
     }
     for field, required in fields_by_list.items():
         require(isinstance(profile.get(field), list), f"profile.{field} must be an array")
@@ -106,6 +103,9 @@ def load_content() -> tuple[dict, list[dict], dict]:
                 text_field(entry, key, f"profile.{field}[{index}]")
             if "url" in entry:
                 check_url(entry["url"], f"profile.{field}[{index}].url")
+            for logo in entry.get("logos", []):
+                local_file(text_field(logo, "path", "affiliation logo"), "affiliation logo")
+                text_field(logo, "alt", "affiliation logo")
     require({item["id"] for item in profile["interests"]} == TOPICS,
             "profile.interests must define the three publication topics")
     seen = set()
@@ -120,7 +120,7 @@ def load_content() -> tuple[dict, list[dict], dict]:
         seen.add(pid)
         require(isinstance(pub.get("year"), int) and not isinstance(pub["year"], bool)
                 and 1900 <= pub["year"] <= 2100, f"{pid}: invalid year")
-        require(pub["type"] in {"preprint", "conference", "journal"},
+        require(pub["type"] in {"preprint", "conference", "journal", "manuscript"},
                 f"{pid}: unknown publication type")
         require(isinstance(pub.get("selected"), bool), f"{pid}: selected must be boolean")
         require(isinstance(pub.get("topics"), list) and bool(pub["topics"])
@@ -133,19 +133,23 @@ def load_content() -> tuple[dict, list[dict], dict]:
             for marker in ("equal", "corresponding"):
                 require(marker not in author or isinstance(author[marker], bool),
                         f"{pid}: {marker} marker must be boolean")
-        require(isinstance(pub.get("links"), list) and bool(pub["links"]),
+        require(isinstance(pub.get("links"), list)
+                and (bool(pub["links"]) or pub["type"] == "manuscript"),
                 f"{pid}: resource links are required")
         for link in pub["links"]:
             require(isinstance(link, dict), f"{pid}: resource link must be an object")
             text_field(link, "label", pid)
             check_url(text_field(link, "url", pid), f"{pid}.links")
-        require(isinstance(pub.get("sources"), list) and bool(pub["sources"]),
+        require(isinstance(pub.get("sources"), list)
+                and (bool(pub["sources"]) or bool(pub.get("owner_source"))),
                 f"{pid}: verification sources are required")
         for source in pub["sources"]:
             check_url(source, f"{pid}.sources")
         if pub["type"] == "preprint":
             require("preprint" in pub["venue"].lower(),
                     f"{pid}: preprint must be labelled explicitly")
+        if pub["type"] == "manuscript":
+            require(pub.get("status") == "Under review", f"{pid}: manuscript status is required")
     require(set(SELECTED).issubset(seen), "a selected publication is missing")
     require(all(pub["selected"] for pub in publications if pub["id"] in SELECTED),
             "selected publication flags disagree with homepage selection")
@@ -197,35 +201,37 @@ def paper_links(pub: dict) -> str:
 
 def paper_html(pub: dict, profile: dict, assets: dict, prefix: str,
                selected: bool = False) -> str:
-    main_url = pub["links"][0]["url"]
+    main_url = pub["links"][0]["url"] if pub["links"] else ""
     classes = "publication selected" if selected else "publication compact"
-    acronym = "START++" if pub["id"] == "start-plus-plus" else PROJECT_NAMES.get(pub["id"], "")
-    terms = " ".join([pub["title"], pub["id"], acronym, pub["venue"], pub["venue_short"],
-                      str(pub["year"]), pub["type"],
-                      *(author["name"] for author in pub["authors"])])
     attrs = (f'id="{h(pub["id"])}" class="{classes}" '
-             f'data-search="{h(terms)}" data-topics="{h(" ".join(pub["topics"]))}"')
+             f'data-topics="{h(" ".join(pub["topics"]))}"')
     asset = assets.get(pub["id"], {})
     if asset.get("path"):
         image = (f'<img src="{h(prefix + asset["path"])}" '
                  f'alt="{h(asset["alt"])}" loading="lazy" decoding="async" '
                  f'width="{int(asset["width"])}" height="{int(asset["height"])}">')
     else:
-        cover_title = "START++" if pub["id"] == "start-plus-plus" else pub["venue_short"]
+        cover_title = ("START++" if pub["id"] == "start-plus-plus" else
+                       PAPER_NAMES.get(pub["id"], pub["venue_short"]))
         image = (f'<div class="paper-cover" aria-label="{h(cover_title)} publication">'
                  f'<b>{h(cover_title)}</b></div>')
-    badge = "Preprint" if pub["type"] == "preprint" else pub["venue_short"]
-    visual = (f'<a class="paper-visual" href="{h(main_url)}">{image}'
-              f'<span class="paper-visual-label">{h(badge)} · {pub["year"]}</span></a>')
+    badge = {"preprint": "Preprint", "manuscript": "Under review"}.get(pub["type"], pub["venue_short"])
+    visual_tag = f'a class="paper-visual" href="{h(main_url)}"' if main_url else 'div class="paper-visual"'
+    visual = (f'<{visual_tag}>{image}'
+              f'<span class="paper-visual-label">{h(badge)} · {pub["year"]}</span>'
+              + ('</a>' if main_url else '</div>'))
     if pub["type"] == "preprint":
         venue = f'<span class="preprint-label">{h(pub["venue"])}</span>, {pub["year"]}.'
     else:
         short = (f' ({h(pub["venue_short"])})'
                  if pub["venue_short"] != pub["venue"] else "")
         venue = f'<span class="venue-name">{h(pub["venue"])}{short}</span>, {pub["year"]}.'
+    if pub.get("status"):
+        venue += f' <span class="publication-status">{h(pub["status"])}</span>.'
+    title = link(main_url, pub["title"]) if main_url else h(pub["title"])
     summary = f'<p class="paper-summary">{h(pub["summary"])}</p>' if selected else ""
     return (f'<article {attrs}>{visual}<div class="paper-content">'
-            f'<h3 class="paper-title">{link(main_url, pub["title"])}</h3>'
+            f'<h3 class="paper-title">{title}</h3>'
             f'<p class="paper-authors">{author_html(pub, profile)}</p>'
             f'<p class="paper-venue">{venue}</p>{summary}{paper_links(pub)}'
             '</div></article>')
@@ -287,15 +293,12 @@ def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
         f'<p>I received my Ph.D. from Nanjing University in {h(graduation)} under the supervision of '
         '<a href="https://cs.nju.edu.cn/shiyh/">Prof. Yinghuan Shi</a>. '
         'I subsequently joined the School of Computer Science as a Yuxiu Postdoctoral Researcher. '
-        'I received my B.Eng. from the '
+        'I received my B.S. from the '
         '<a href="https://www.ustc.edu.cn/">University of Science and Technology of China</a> in 2020.</p>'
         + interests + '</section>'
     )
     news = '<section class="content-section" id="news">' + heading("Recent News")
-    news += news_html(profile["news"][:5])
-    if len(profile["news"]) > 5:
-        news += ('<details class="more-news"><summary>Earlier news</summary>' +
-                 news_html(profile["news"][5:]) + '</details>')
+    news += news_html(profile["news"])
     news += '</section>'
     papers = ('<section class="content-section" id="selected-publications">' +
               heading("Selected Publications", "publications/", "All publications") +
@@ -306,10 +309,12 @@ def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
     experience = ('<section class="content-section" id="experience">' +
                   heading("Experience & Education") + '<ul class="experience-list">')
     for item in profile["experience"]:
-        logo = (f'<img class="education-logo" src="{h(item["logo"])}" '
-                f'alt="{h(item["institution"])} logo" width="24" height="28">'
-                if item.get('logo') else '')
-        experience += (f'<li><span class="period">{h(item["period"])}</span><span>'
+        logo = '<span class="experience-logos">' + ''.join(
+            f'<img class="education-logo {h(mark.get("class", ""))}" src="{h(mark["path"])}" '
+            f'alt="{h(mark["alt"])}" width="{int(mark.get("width", 24))}" height="28">'
+            for mark in item.get("logos", [])
+        ) + '</span>'
+        experience += (f'<li><span class="period">{h(item["period"])}</span><span class="experience-info">'
                        + logo +
                        f'<strong>{h(item["role"])}</strong>'
                        f'<span class="institution">{h(item["institution"])}</span>'
@@ -317,10 +322,7 @@ def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
     experience += '</ul></section>'
     honors = ('<section class="content-section" id="honors">' +
               heading("Honors & Awards", "certificates/", "View certificates") +
-              honors_html(profile["honors"][:5]))
-    if len(profile["honors"]) > 5:
-        honors += ('<details class="earlier-honors"><summary>Earlier awards</summary>' +
-                   honors_html(profile["honors"][5:]) + '</details>')
+              honors_html(profile["honors"]))
     honors += '</section>'
     return about + news + papers + experience + honors
 
@@ -330,10 +332,7 @@ def publications_content(profile: dict, publications: list[dict], assets: dict) 
              '<p class="page-intro">Research on brain decoding, large multimodal models, '
              'and domain generalization. Listed by year.</p>')
     filters = '<div class="publication-tools" data-publication-tools hidden>'
-    filters += ('<label class="search-label" for="publication-search">Search publications</label>'
-                '<input class="search-field" id="publication-search" type="search" '
-                'placeholder="Title, author, venue, or year" autocomplete="off">'
-                '<div class="filter-options" role="group" aria-label="Filter by research area">')
+    filters += '<div class="filter-options" role="group" aria-label="Filter by research area">'
     for topic, name in [("all", "All research"), *((item["id"], item["title"]) for item in profile["interests"])]:
         pressed = "true" if topic == "all" else "false"
         filters += f'<button type="button" data-topic="{h(topic)}" aria-pressed="{pressed}">{h(name)}</button>'
@@ -349,34 +348,25 @@ def publications_content(profile: dict, publications: list[dict], assets: dict) 
                       "\n".join(paper_html(pub, profile, assets, "../") for pub in years[year]) +
                       '</div></section>')
     return (intro + filters + contribution_note() + "\n".join(groups) +
-            '<p class="empty-results" hidden>No publications match your search. '
-            'Try a different keyword or research area.</p>')
+            '<p class="empty-results" hidden>No publications in this research area.</p>')
 
 
-def projects_content(publications: list[dict], assets: dict) -> str:
-    by_id = {pub["id"]: pub for pub in publications}
-    output = ('<h1 class="page-title">Projects & Code</h1>'
-              '<p class="page-intro">Selected open-source implementations and research resources.</p>'
-              '<p class="project-hub-link"><a href="../NJU-BrainDecoding/">NJU Brain Decoding research hub</a></p>')
-    for group, ids in PROJECT_GROUPS:
-        output += '<section class="project-section"><h2>' + h(group) + '</h2>'
-        for pid in ids:
-            pub = by_id[pid]
-            require(any(item["label"] in {"Code", "Resources"} for item in pub["links"]),
-                    f"{pid}: no verified repository link for the project")
-            asset = assets.get(pid, {})
-            image = ""
-            classes = "project"
-            if asset.get("path"):
-                image = (f'<img class="project-image" src="{h("../" + asset["path"])}" '
-                         f'alt="{h(asset["alt"])}" loading="lazy" decoding="async" '
-                         f'width="{int(asset["width"])}" height="{int(asset["height"])}">')
-            else:
-                classes += " project-no-image"
-            output += (f'<article class="{classes}" id="{h(pid)}">{image}<div>'
-                       f'<h3>{h(PROJECT_NAMES[pid])}</h3><p>{h(pub["summary"])}</p>'
-                       f'{paper_links(pub)}</div></article>')
-        output += '</section>'
+def projects_content(profile: dict) -> str:
+    output = ('<h1 class="page-title">Projects</h1>'
+              '<p class="page-intro">Research project participation and talent development programs.</p>'
+              '<section class="content-section">' + heading("Talent & Innovation Programs") +
+              '<ul class="funded-project-list">')
+    for item in profile["project_programs"]:
+        output += (f'<li><strong lang="zh-CN">{h(item["title"])}</strong>'
+                   f'<span class="project-meta">{h(item["organization"])} · {h(item["year"])}</span></li>')
+    output += '</ul></section><section class="content-section">' + heading("Research Projects")
+    output += '<ul class="funded-project-list">'
+    for item in profile["research_projects"]:
+        number = f' · {h(item["number"])}' if item.get("number") else ''
+        output += (f'<li><strong lang="zh-CN">{h(item["title"])}</strong>'
+                   f'<span class="project-meta" lang="zh-CN">{h(item["program"])}{number}</span>'
+                   f'<span class="project-meta">{h(item["period"])} · {h(item["role"])}</span></li>')
+    output += '</ul></section>'
     return output
 
 
@@ -428,6 +418,8 @@ def layout(profile: dict, page: str, body: str) -> str:
     profile_heading = "h1" if page == "home" else "h2"
     verification = (f'<meta name="google-site-verification" content="{h(profile["google_verify"])}">'
                     if profile.get("google_verify") else '')
+    css_version = hashlib.sha256((ROOT / 'assets/css/academic.css').read_bytes()).hexdigest()[:12]
+    js_version = hashlib.sha256((ROOT / 'assets/js/academic.js').read_bytes()).hexdigest()[:12]
     return f'''<!doctype html>
 <!-- Generated by scripts/build_site.py. Edit site/*.json and rebuild. -->
 <html lang="en">
@@ -447,10 +439,10 @@ def layout(profile: dict, page: str, body: str) -> str:
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#183a54">
   <link rel="icon" href="{prefix}assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="{prefix}assets/css/academic.css">
+  <link rel="stylesheet" href="{prefix}assets/css/academic.css?v={css_version}">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">{schema}</script>
-  <script src="{prefix}assets/js/academic.js" defer></script>
+  <script src="{prefix}assets/js/academic.js?v={js_version}" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -546,7 +538,7 @@ def build(profile: dict, publications: list[dict], assets: dict) -> dict[str, st
     outputs = {
         "index.html": layout(profile, "home", home_content(profile, publications, assets)),
         "publications/index.html": layout(profile, "publications", publications_content(profile, publications, assets)),
-        "projects/index.html": layout(profile, "projects", projects_content(publications, assets)),
+        "projects/index.html": layout(profile, "projects", projects_content(profile)),
         "service/index.html": layout(profile, "service", service_content(profile)),
         "certificates/index.html": layout(profile, "certificates", certificates_content(profile)),
     }

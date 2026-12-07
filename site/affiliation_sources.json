@@ -1,0 +1,14 @@
+{
+  "nju-cs": {
+    "path": "assets/images/education/nju-cs.svg",
+    "source_url": "https://cs.nju.edu.cn/_upload/article/images/4d/8d/c432c63248c0823b9d3504301f76/f1104a9b-9039-4b6c-8253-5adcb345d3e1.jpg",
+    "source_page": "https://cs.nju.edu.cn/c7/59/c1660a51033/pagem.htm",
+    "treatment": "Official emblem, displayed through an SVG viewport excluding the caption."
+  },
+  "ustc-cs": {
+    "path": "assets/images/education/ustc-cs.svg",
+    "source_url": "https://cs.ustc.edu.cn/_upload/site/00/38/56/logo.png",
+    "source_page": "https://cs.ustc.edu.cn/",
+    "treatment": "Official school wordmark, displayed through an SVG viewport in dark ink for a white background. No separate school emblem was verified."
+  }
+}

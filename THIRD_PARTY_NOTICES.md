@@ -13,6 +13,11 @@ The organization of the top navigation and academic content also references
 [Zequn Sun's homepage](https://sunzequn.github.io/). No source code or personal
 content from these two websites is included.
 
+The plain-list presentation of funded research projects references
+[Yinghuan Shi's Major Grants list](https://cs.nju.edu.cn/shiyh/research.html).
+Project participation, roles, and dates come from the owner's CV, rather than
+the supervisor's roles or funding periods.
+
 The existing repository's MIT license and original copyright notice remain
 unchanged for the earlier theme and assets.
 
@@ -39,3 +44,16 @@ It is not an experimental visualization.
 Research figures, personal photos, and publication content retain the rights
 of their respective authors and publishers; the site's software license does
 not relicense them.
+
+## Affiliation logos
+
+The NJU Computer Science emblem comes from the
+[official department emblem announcement](https://cs.nju.edu.cn/c7/59/c1660a51033/pagem.htm).
+The USTC Computer Science school wordmark comes from the
+[official school website header](https://cs.ustc.edu.cn/).
+The SVG files embed the official images and use viewports to omit surrounding
+captions. The USTC header's white wordmark is displayed in dark ink for the white
+page background. It is a school wordmark, not a newly invented school emblem.
+Source image URLs and these treatments are recorded in
+site/affiliation_sources.json. University and school marks retain their owners'
+rights and are used only to identify the educational and professional affiliations.

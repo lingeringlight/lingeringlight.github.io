@@ -1,0 +1,149 @@
+{
+  "checked": "2026-12-07",
+  "breakpoints": [
+    {
+      "clientWidth": 360,
+      "details": 0,
+      "overflow": false,
+      "route": "/",
+      "scrollWidth": 360,
+      "searches": 0,
+      "width": 375
+    },
+    {
+      "clientWidth": 360,
+      "details": 0,
+      "overflow": false,
+      "route": "/publications/",
+      "scrollWidth": 360,
+      "searches": 0,
+      "width": 375
+    },
+    {
+      "clientWidth": 360,
+      "details": 0,
+      "overflow": false,
+      "route": "/projects/",
+      "scrollWidth": 360,
+      "searches": 0,
+      "width": 375
+    },
+    {
+      "clientWidth": 360,
+      "details": 0,
+      "overflow": false,
+      "route": "/service/",
+      "scrollWidth": 360,
+      "searches": 0,
+      "width": 375
+    },
+    {
+      "clientWidth": 360,
+      "details": 0,
+      "overflow": false,
+      "route": "/certificates/",
+      "scrollWidth": 360,
+      "searches": 0,
+      "width": 375
+    },
+    {
+      "clientWidth": 753,
+      "details": 0,
+      "overflow": false,
+      "route": "/",
+      "scrollWidth": 753,
+      "searches": 0,
+      "width": 768
+    },
+    {
+      "clientWidth": 753,
+      "details": 0,
+      "overflow": false,
+      "route": "/publications/",
+      "scrollWidth": 753,
+      "searches": 0,
+      "width": 768
+    },
+    {
+      "clientWidth": 753,
+      "details": 0,
+      "overflow": false,
+      "route": "/projects/",
+      "scrollWidth": 753,
+      "searches": 0,
+      "width": 768
+    },
+    {
+      "clientWidth": 753,
+      "details": 0,
+      "overflow": false,
+      "route": "/service/",
+      "scrollWidth": 753,
+      "searches": 0,
+      "width": 768
+    },
+    {
+      "clientWidth": 753,
+      "details": 0,
+      "overflow": false,
+      "route": "/certificates/",
+      "scrollWidth": 753,
+      "searches": 0,
+      "width": 768
+    },
+    {
+      "clientWidth": 1425,
+      "details": 0,
+      "overflow": false,
+      "route": "/",
+      "scrollWidth": 1425,
+      "searches": 0,
+      "width": 1440
+    },
+    {
+      "clientWidth": 1425,
+      "details": 0,
+      "overflow": false,
+      "route": "/publications/",
+      "scrollWidth": 1425,
+      "searches": 0,
+      "width": 1440
+    },
+    {
+      "clientWidth": 1425,
+      "details": 0,
+      "overflow": false,
+      "route": "/projects/",
+      "scrollWidth": 1425,
+      "searches": 0,
+      "width": 1440
+    },
+    {
+      "clientWidth": 1425,
+      "details": 0,
+      "overflow": false,
+      "route": "/service/",
+      "scrollWidth": 1425,
+      "searches": 0,
+      "width": 1440
+    },
+    {
+      "clientWidth": 1425,
+      "details": 0,
+      "overflow": false,
+      "route": "/certificates/",
+      "scrollWidth": 1425,
+      "searches": 0,
+      "width": 1440
+    }
+  ],
+  "filters": {
+    "all": 18,
+    "brain": 2,
+    "multimodal": 6,
+    "generalization": 14
+  },
+  "mobileMenu": "open, Escape, and close after navigation passed",
+  "certificateAnchor": "national-scholarship-2024 passed",
+  "resourceCache": "Resolved stale prior script by content-hash query versions"
+}
