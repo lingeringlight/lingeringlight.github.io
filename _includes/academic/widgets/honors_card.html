@@ -1,0 +1,18 @@
+{% if site.data.profile.awards %}
+<section class="my-3 bg-white shadow-sm rounded-xl" id="honors">
+<h2 class="h6 p-3 mb-0 border-bottom border-gray">Honors &amp; Awards</h2>
+{% for item in site.data.profile.awards %}
+<article class="honor-item d-flex align-items-center {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+<div class="honor-visual {% if item.image_kind == 'logo' %}honor-visual-logo{% endif %}">
+{% if item.certificate %}<a href="{{ item.certificate | relative_url }}" target="_blank" rel="noopener" aria-label="View certificate for {{ item.name | strip_html | escape }}">{% endif %}
+<img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | escape }}" loading="lazy">
+{% if item.certificate %}</a>{% endif %}
+</div>
+<div class="honor-copy">
+<h3 class="honor-title">{{ item.name }}</h3>
+<p class="small text-muted mt-2 mb-0">{{ item.date }}</p>
+{% if item.certificate %}<a class="small d-inline-block mt-2" href="{{ item.certificate | relative_url }}" target="_blank" rel="noopener">[Certificate]</a>{% endif %}
+</div></article>
+{% endfor %}
+</section>
+{% endif %}

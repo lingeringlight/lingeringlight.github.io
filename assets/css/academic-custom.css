@@ -18,3 +18,34 @@ body { padding-top: 4.5rem; }
 .publication-copy { padding: 1.1rem 1.5rem !important; }
 aside .sticky-top { position: static; }
 }
+
+/* Education and honors have their own cards. */
+.university-logo { width: 76px; height: 84px; flex: 0 0 76px; object-fit: contain; }
+.education-entry > div, .honor-copy { min-width: 0; }
+.honor-item { padding: 20px 24px; gap: 24px; }
+.honor-visual { flex: 0 0 200px; width: 200px; text-align: center; }
+.honor-visual a { display: block; }
+.honor-visual img { max-width: 100%; width: auto; height: 150px; object-fit: contain; border-radius: 4px; }
+.honor-visual-logo img { width: 76px; height: 84px; }
+.honor-copy { flex: 1; }
+.honor-title { font-size: 1rem; line-height: 1.5; font-weight: 400; margin: 0; }
+.publication-item.has-cover .publication-visual { flex: 0 0 36%; max-width: 36%; }
+.publication-item.has-cover .publication-copy { flex: 0 0 64%; max-width: 64%; }
+.publication-image-link { display: block; width: 100%; }
+.publication-image-link img { max-height: 230px; object-fit: contain; }
+@media (max-width: 767.98px) {
+.honor-item { gap: 18px; padding: 20px; }
+.honor-visual { flex-basis: 108px; width: 108px; }
+.honor-visual img { height: auto; max-height: 138px; max-width: 108px; }
+.honor-visual-logo img { width: 64px; height: 72px; }
+.university-logo { width: 60px; height: 72px; flex-basis: 60px; margin-right: 18px !important; }
+.publication-item.has-cover .publication-visual { flex: 0 0 100%; max-width: 100%; padding: 20px 24px 0 !important; }
+.publication-item.has-cover .publication-copy { flex: 0 0 100%; max-width: 100%; }
+.publication-image-link { max-width: 360px; margin: 0 auto; }
+.publication-image-link img { max-height: 240px; }
+}
+@media (max-width: 380px) {
+.honor-item { align-items: flex-start !important; gap: 12px; padding: 16px; }
+.honor-visual { flex-basis: 88px; width: 88px; }
+.honor-visual img { max-width: 88px; }
+}

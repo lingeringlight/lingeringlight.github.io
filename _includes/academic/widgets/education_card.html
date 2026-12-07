@@ -1,0 +1,16 @@
+{% if site.data.profile.education %}
+<section class="my-3 bg-white shadow-sm rounded-xl" id="education">
+<h2 class="h6 p-3 mb-0 border-bottom border-gray">Education</h2>
+<div class="px-4">
+{% for item in site.data.profile.education %}
+<article class="education-entry d-flex align-items-center py-4 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+<img class="university-logo mr-4" src="{{ item.logo | relative_url }}" alt="{{ item.name | escape }} logo" width="76" height="84" loading="lazy">
+<div class="flex-grow-1">
+<h3 class="h6 mb-1">{{ item.name }}</h3>
+{% if item.dept %}<p class="small mb-1 text-muted">{{ item.dept }}</p>{% endif %}
+<div class="small">{{ item.position }}</div>
+{% if item.date != "" %}<p class="small text-muted mt-1 mb-0"><i>{{ item.date }}</i></p>{% endif %}
+</div></article>
+{% endfor %}
+</div></section>
+{% endif %}

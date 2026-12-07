@@ -1,7 +1,7 @@
 {% assign item = include.item %}
-<article class="publication-item row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
-<div class="col-md-3 col-xl-2 p-3 publication-visual d-none d-md-flex align-items-center justify-content-center">
-{% if item.cover %}<img src="{{ item.cover | relative_url }}" alt="Figure from {{ item.title | escape }}" class="w-100 rounded-sm" loading="lazy">
+<article class="publication-item {% if item.cover %}has-cover{% endif %} row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
+<div class="col-md-3 col-xl-2 p-3 publication-visual {% if item.cover %}d-flex{% else %}d-none d-md-flex{% endif %} align-items-center justify-content-center">
+{% if item.cover %}<a class="publication-image-link" href="{{ item.cover | relative_url }}" target="_blank" rel="noopener" aria-label="View full-size figure for {{ item.title | escape }}"><img src="{{ item.cover | relative_url }}" alt="Figure from {{ item.title | escape }}" class="w-100 rounded-sm" loading="lazy"></a>
 {% else %}<span class="venue-label">{{ item.venue }}</span>{% endif %}
 </div>
 <div class="col-md-9 col-xl-10 p-3 pl-md-0 publication-copy">
