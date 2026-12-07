@@ -1,0 +1,244 @@
+{
+  "name": "Jintao Guo",
+  "name_cn": "郭金涛",
+  "position": "Yuxiu Postdoctoral Researcher",
+  "position_cn": "毓秀博士后",
+  "department": "School of Computer Science",
+  "department_url": "https://cs.nju.edu.cn/",
+  "affiliation": "Nanjing University",
+  "affiliation_url": "https://www.nju.edu.cn/",
+  "email": "guojintao@smail.nju.edu.cn",
+  "scholar": "https://scholar.google.com/citations?user=K4lrdKc_YLUC",
+  "github": "https://github.com/lingeringlight",
+  "photo": "jintao_p6.jpg",
+  "url": "https://lingeringlight.github.io",
+  "updated": "2026-12-07",
+  "description": "Jintao Guo is a Yuxiu Postdoctoral Researcher at Nanjing University, working on brain decoding, large multimodal models, and domain generalization.",
+  "interests": [
+    {
+      "id": "brain",
+      "title": "Brain Decoding",
+      "detail": "Cross-subject fMRI decoding, neural representation learning, and visual reconstruction."
+    },
+    {
+      "id": "multimodal",
+      "title": "Large Multimodal Models",
+      "detail": "Unified multimodal understanding and generation, and transferable multimodal representations."
+    },
+    {
+      "id": "generalization",
+      "title": "Domain Generalization",
+      "detail": "Robust learning across domains, generalizable state space models, and medical image analysis."
+    }
+  ],
+  "experience": [
+    {
+      "period": "2026–Present",
+      "role": "Yuxiu Postdoctoral Researcher",
+      "institution": "Nanjing University",
+      "detail": "School of Computer Science · 南京大学计算机学院毓秀博士后"
+    },
+    {
+      "period": "Jun. 2026",
+      "role": "Ph.D.",
+      "institution": "Nanjing University",
+      "detail": "Advisor: Prof. Yinghuan Shi. Admitted to the M.Eng. program in Sep. 2020.",
+      "logo": "assets/images/education/nju.svg"
+    },
+    {
+      "period": "Jun. 2020",
+      "role": "B.Eng.",
+      "institution": "University of Science and Technology of China",
+      "detail": "中国科学技术大学",
+      "logo": "assets/images/education/ustc.jpg"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026",
+      "text": "I received my Ph.D. in June 2026 and subsequently joined the School of Computer Science, Nanjing University, as a Yuxiu Postdoctoral Researcher."
+    },
+    {
+      "date": "2026",
+      "text": "Our work on token-aware state space modeling, START++, appears in IEEE TPAMI.",
+      "url": "https://cs.nju.edu.cn/shiyh/pub.html"
+    },
+    {
+      "date": "2026",
+      "text": "Our work on model merging, SVC, is accepted to ICML 2026.",
+      "url": "https://arxiv.org/abs/2602.05536"
+    },
+    {
+      "date": "May 2026",
+      "text": "StableMind is available on arXiv: source-free adaptation for cross-subject fMRI decoding.",
+      "url": "https://arxiv.org/abs/2605.02586"
+    },
+    {
+      "date": "Mar 2026",
+      "text": "Duala is accepted to CVPR 2026.",
+      "url": "https://nju-braindecoding.github.io/papers/duala/"
+    },
+    {
+      "date": "May 2025",
+      "text": "Our survey on unified multimodal understanding and generation models is released.",
+      "url": "https://arxiv.org/abs/2505.02567"
+    },
+    {
+      "date": "Apr 2025",
+      "text": "Mamba-Sea is accepted to IEEE TMI.",
+      "url": "https://arxiv.org/abs/2504.17515"
+    },
+    {
+      "date": "Jan 2025",
+      "text": "Selected for the Doctoral Student Special Program of the CAST Young Talents Support Project (CAAI)."
+    },
+    {
+      "date": "Dec 2024",
+      "text": "Awarded the National Scholarship and Outstanding Graduate Model at Nanjing University."
+    },
+    {
+      "date": "Dec 2024",
+      "text": "TIMO is accepted to AAAI 2025.",
+      "url": "https://arxiv.org/abs/2412.11375"
+    },
+    {
+      "date": "Sep 2024",
+      "text": "START is accepted to NeurIPS 2024; SETA is accepted to IEEE TIP."
+    },
+    {
+      "date": "Apr 2024",
+      "text": "Our survey on domain generalization in complex business scenarios is accepted by Bulletin of National Natural Science Foundation of China.",
+      "url": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm"
+    },
+    {
+      "date": "Feb 2024",
+      "text": "Our work on disentangling spurious and enhancing potential correlations is accepted to IEEE TIP.",
+      "url": "https://arxiv.org/abs/2401.05752"
+    },
+    {
+      "date": "Dec 2023",
+      "text": "Awarded the Tencent Scholarship and Outstanding Graduate Student at Nanjing University."
+    },
+    {
+      "date": "Sep 2023",
+      "text": "PLACE Dropout is accepted to ACM TOMM.",
+      "url": "https://arxiv.org/abs/2112.03676"
+    },
+    {
+      "date": "Jul 2023",
+      "text": "DomainDrop is accepted to ICCV 2023.",
+      "url": "https://arxiv.org/abs/2308.10285"
+    },
+    {
+      "date": "Feb 2023",
+      "text": "ALOFT is accepted to CVPR 2023.",
+      "url": "https://arxiv.org/abs/2303.11674"
+    }
+  ],
+  "honors": [
+    {
+      "year": "2025",
+      "title": "Young Talents Support Project — Doctoral Student Special Program",
+      "detail": "China Association for Science and Technology / CAAI",
+      "certificate_id": "cast-2025",
+      "certificate_image": "assets/images/honors/cast-2025.jpg",
+      "certificate_pdf": "images/青托证书.pdf"
+    },
+    {
+      "year": "2024",
+      "title": "National Scholarship",
+      "detail": "Nanjing University",
+      "certificate_id": "national-scholarship-2024",
+      "certificate_image": "assets/images/honors/national-scholarship-2024.jpg",
+      "certificate_pdf": "images/国家奖学金荣誉证书.pdf"
+    },
+    {
+      "year": "2024",
+      "title": "Outstanding Graduate Model",
+      "detail": "Nanjing University",
+      "certificate_id": "graduate-model-2024",
+      "certificate_image": "assets/images/honors/graduate-model-2024.jpg",
+      "certificate_pdf": "images/优秀研究生标兵_2024.pdf"
+    },
+    {
+      "year": "2023",
+      "title": "Tencent Scholarship",
+      "detail": "Nanjing University",
+      "certificate_id": "tencent-scholarship-2023",
+      "certificate_image": "assets/images/honors/tencent-scholarship-2023.jpg",
+      "certificate_pdf": "images/腾讯奖学金_2023.pdf"
+    },
+    {
+      "year": "2023",
+      "title": "Outstanding Graduate Student",
+      "detail": "Nanjing University",
+      "certificate_id": "outstanding-graduate-2023",
+      "certificate_image": "assets/images/honors/outstanding-graduate-2023.jpg",
+      "certificate_pdf": "images/优秀研究生_2023.pdf"
+    },
+    {
+      "year": "2020, 2021",
+      "title": "Academic Scholarship for Master",
+      "detail": "Nanjing University"
+    },
+    {
+      "year": "2016, 2018, 2019",
+      "title": "Scholarship for Talented Students",
+      "detail": "University of Science and Technology of China"
+    },
+    {
+      "year": "2016",
+      "title": "Freshman Seminar Outstanding Paper Award",
+      "detail": "University of Science and Technology of China"
+    }
+  ],
+  "conference_service": [
+    {
+      "name": "International Conference on Machine Learning",
+      "short": "ICML",
+      "years": "2025"
+    },
+    {
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "short": "CVPR",
+      "years": "2023–2025"
+    },
+    {
+      "name": "Conference on Neural Information Processing Systems",
+      "short": "NeurIPS",
+      "years": "2024"
+    },
+    {
+      "name": "International Conference on Learning Representations",
+      "short": "ICLR",
+      "years": "2025"
+    },
+    {
+      "name": "AAAI Conference on Artificial Intelligence",
+      "short": "AAAI",
+      "years": "2022–2025"
+    },
+    {
+      "name": "IEEE/CVF International Conference on Computer Vision",
+      "short": "ICCV",
+      "years": "2023, 2025"
+    },
+    {
+      "name": "International Joint Conference on Artificial Intelligence",
+      "short": "IJCAI",
+      "years": "2023"
+    }
+  ],
+  "journal_service": [
+    {
+      "name": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "short": "TCSVT"
+    },
+    {
+      "name": "IEEE Journal of Biomedical and Health Informatics",
+      "short": "JBHI"
+    }
+  ],
+  "phd_graduation": "2026-06",
+  "google_verify": "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
+}

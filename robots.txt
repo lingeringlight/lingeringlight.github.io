@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /site/
+Disallow: /scripts/
+Disallow: /docs/
+
+Sitemap: https://lingeringlight.github.io/sitemap.xml

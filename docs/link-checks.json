@@ -1,0 +1,222 @@
+{
+  "initial": {
+    "checked": 32,
+    "httpSuccess": 29,
+    "removed404": "https://github.com/RubyHoho/DGeneralization",
+    "headRestrictedButContentVerified": [
+      "https://cs.nju.edu.cn/shiyh/pub.html",
+      "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm"
+    ]
+  },
+  "repeat": [
+    {
+      "url": "https://arxiv.org/abs/2112.03676",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2112.03676"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.11674",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2303.11674"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.10285",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2308.10285"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05752",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2401.05752"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.11792",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2403.11792"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.16020",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2410.16020"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.11375",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2412.11375"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.17515",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2504.17515"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.02567",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2505.02567"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05536",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2602.05536"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.07625",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2603.07625"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.02586",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2605.02586"
+    },
+    {
+      "url": "https://cs.nju.edu.cn/shiyh/pub.html",
+      "status": 403,
+      "resolved": "https://cs.nju.edu.cn/shiyh/pub.html"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.patcog.2025.112082",
+      "status": 200,
+      "resolved": "https://linkinghub.elsevier.com/retrieve/pii/S0031320325007423"
+    },
+    {
+      "url": "https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lingeringlight/ALOFT",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lingeringlight/DomainDrop",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lingeringlight/PLACEdropout",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lingeringlight/SETA",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lingeringlight/StableMind",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://github.com/lingeringlight/START",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lyymuwu/SVC",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/lyymuwu/TIMO",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/orange-czh/Mamba-Sea",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/ShumengLI/Duala",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://github.com/wrf-nj/DCON",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/wrf-nj/MEDU",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm",
+      "status": 403,
+      "resolved": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm"
+    },
+    {
+      "url": "https://nju-braindecoding.github.io/papers/duala/",
+      "status": 200,
+      "resolved": "https://nju-braindecoding.github.io/papers/duala/"
+    },
+    {
+      "url": "https://nju-braindecoding.github.io/papers/stablemind/",
+      "status": 200,
+      "resolved": "https://nju-braindecoding.github.io/papers/stablemind/"
+    },
+    {
+      "url": "https://papers.miccai.org/miccai-2025/0362-Paper2169.html",
+      "status": 200,
+      "resolved": "https://papers.miccai.org/miccai-2025/0362-Paper2169.html"
+    }
+  ],
+  "githubApiVerification": [
+    {
+      "repo": "ATH-MaaS/Awesome-Unified-Multimodal-Models",
+      "ok": true,
+      "canonical": "ATH-MaaS/Awesome-Unified-Multimodal-Models"
+    },
+    {
+      "repo": "lingeringlight/ALOFT",
+      "ok": true,
+      "canonical": "lingeringlight/ALOFT"
+    },
+    {
+      "repo": "lingeringlight/DomainDrop",
+      "ok": true,
+      "canonical": "lingeringlight/DomainDrop"
+    },
+    {
+      "repo": "lingeringlight/PLACEdropout",
+      "ok": true,
+      "canonical": "lingeringlight/PLACEdropout"
+    },
+    {
+      "repo": "lingeringlight/SETA",
+      "ok": true,
+      "canonical": "lingeringlight/SETA"
+    },
+    {
+      "repo": "lingeringlight/StableMind",
+      "ok": true,
+      "canonical": "lingeringlight/StableMind"
+    },
+    {
+      "repo": "lingeringlight/START",
+      "ok": true,
+      "canonical": "lingeringlight/START"
+    },
+    {
+      "repo": "lyymuwu/SVC",
+      "ok": true,
+      "canonical": "lyymuwu/SVC"
+    },
+    {
+      "repo": "lyymuwu/TIMO",
+      "ok": true,
+      "canonical": "lyymuwu/TIMO"
+    },
+    {
+      "repo": "orange-czh/Mamba-Sea",
+      "ok": true,
+      "canonical": "orange-czh/Mamba-Sea"
+    },
+    {
+      "repo": "ShumengLI/Duala",
+      "ok": true,
+      "canonical": "ShumengLI/Duala"
+    },
+    {
+      "repo": "wrf-nj/DCON",
+      "ok": true,
+      "canonical": "wrf-nj/DCON"
+    },
+    {
+      "repo": "wrf-nj/MEDU",
+      "ok": true,
+      "canonical": "wrf-nj/MEDU"
+    }
+  ]
+}

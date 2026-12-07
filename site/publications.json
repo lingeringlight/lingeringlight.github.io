@@ -1,0 +1,755 @@
+[
+  {
+    "id": "stablemind",
+    "title": "StableMind: Source-Free Cross-Subject fMRI Decoding with Regularized Adaptation",
+    "authors": [
+      {
+        "name": "Jintao Guo",
+        "equal": true
+      },
+      {
+        "name": "Lin Wang",
+        "equal": true
+      },
+      {
+        "name": "Shumeng Li"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Yulin Zhou"
+      },
+      {
+        "name": "Luyang Cao"
+      },
+      {
+        "name": "Hairong Zheng",
+        "corresponding": true
+      },
+      {
+        "name": "Yinghuan Shi",
+        "corresponding": true
+      }
+    ],
+    "year": 2026,
+    "venue_short": "arXiv",
+    "venue": "arXiv preprint",
+    "type": "preprint",
+    "topics": [
+      "brain",
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2605.02586"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/StableMind"
+      },
+      {
+        "label": "Project",
+        "url": "https://nju-braindecoding.github.io/papers/stablemind/"
+      }
+    ],
+    "summary": "Regularized source-free adaptation improves cross-subject fMRI decoding when new-subject data are limited.",
+    "sources": [
+      "https://arxiv.org/abs/2605.02586",
+      "https://arxiv.org/html/2605.02586v1"
+    ]
+  },
+  {
+    "id": "duala",
+    "title": "Duala: Dual-Level Alignment of Subjects and Stimuli for Cross-Subject fMRI Decoding",
+    "authors": [
+      {
+        "name": "Shumeng Li"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Yulin Zhou"
+      },
+      {
+        "name": "Luyang Cao"
+      },
+      {
+        "name": "Yinghuan Shi",
+        "corresponding": true
+      }
+    ],
+    "year": 2026,
+    "venue_short": "CVPR",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "conference",
+    "topics": [
+      "brain",
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2603.07625"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ShumengLI/Duala"
+      },
+      {
+        "label": "Project",
+        "url": "https://nju-braindecoding.github.io/papers/duala/"
+      }
+    ],
+    "summary": "Joint subject-level and stimulus-level alignment improves cross-subject visual decoding from limited fMRI data.",
+    "sources": [
+      "https://arxiv.org/html/2603.07625v1",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Duala_Dual-Level_Alignment_of_Subjects_and_Stimuli_for_Cross-Subject_fMRI_CVPR_2026_paper.html",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "start-plus-plus",
+    "title": "Token-Aware State Space Modeling for Visual Domain Generalization",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Zihan Cheng"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Lin Wang"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Alex Chi Chung Kot"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2026,
+    "venue_short": "TPAMI",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Publication record",
+        "url": "https://cs.nju.edu.cn/shiyh/pub.html"
+      }
+    ],
+    "summary": "Token-aware state space modeling is studied for visual domain generalization.",
+    "sources": [
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "svc",
+    "title": "When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging",
+    "authors": [
+      {
+        "name": "Yayuan Li"
+      },
+      {
+        "name": "Ze Peng"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Yue Duan"
+      },
+      {
+        "name": "Yinghuan Shi",
+        "corresponding": true
+      }
+    ],
+    "year": 2026,
+    "venue_short": "ICML",
+    "venue": "International Conference on Machine Learning",
+    "type": "conference",
+    "topics": [
+      "multimodal"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2602.05536"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lyymuwu/SVC"
+      }
+    ],
+    "summary": "Singular value calibration mitigates the over-accumulation of shared knowledge when merging vision and language models.",
+    "sources": [
+      "https://arxiv.org/abs/2602.05536",
+      "https://arxiv.org/html/2602.05536v2",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "dcon",
+    "title": "A hybrid dual-augmentation constraint framework for single-source domain generalization in medical image segmentation",
+    "authors": [
+      {
+        "name": "Ruofan Wang"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Qian Yu"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "year": 2026,
+    "venue_short": "PR",
+    "venue": "Pattern Recognition",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1016/j.patcog.2025.112082"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/wrf-nj/DCON"
+      }
+    ],
+    "summary": "Asymmetric augmentation and bilevel contrastive learning improve single-source generalization in medical image segmentation.",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0031320325007423",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "unified-multimodal-survey",
+    "title": "Unified Multimodal Understanding and Generation Models: Advances, Challenges, and Opportunities",
+    "authors": [
+      {
+        "name": "Shanshan Zhao",
+        "equal": true
+      },
+      {
+        "name": "Xinjie Zhang",
+        "equal": true
+      },
+      {
+        "name": "Jintao Guo",
+        "equal": true
+      },
+      {
+        "name": "Jiakui Hu"
+      },
+      {
+        "name": "Lunhao Duan"
+      },
+      {
+        "name": "Minghao Fu"
+      },
+      {
+        "name": "Yong Xien Chng"
+      },
+      {
+        "name": "Guo-Hua Wang"
+      },
+      {
+        "name": "Qing-Guo Chen"
+      },
+      {
+        "name": "Zhao Xu"
+      },
+      {
+        "name": "Weihua Luo"
+      },
+      {
+        "name": "Kaifu Zhang"
+      }
+    ],
+    "year": 2025,
+    "venue_short": "arXiv",
+    "venue": "arXiv preprint",
+    "type": "preprint",
+    "topics": [
+      "multimodal"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2505.02567"
+      },
+      {
+        "label": "Resources",
+        "url": "https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models"
+      }
+    ],
+    "summary": "A survey of architectures, datasets, benchmarks, and open challenges for unified multimodal understanding and generation.",
+    "sources": [
+      "https://arxiv.org/abs/2505.02567",
+      "https://arxiv.org/html/2505.02567v6"
+    ]
+  },
+  {
+    "id": "medu",
+    "title": "Fusing Dual Encoders: Single-source Domain Generalization with Extremely Few Annotations",
+    "authors": [
+      {
+        "name": "Ruofan Wang"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "year": 2025,
+    "venue_short": "MICCAI",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+    "type": "conference",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://papers.miccai.org/miccai-2025/0362-Paper2169.html"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/wrf-nj/MEDU"
+      }
+    ],
+    "summary": "Dual encoders and perturbation consistency enable single-source medical image segmentation with very few annotated volumes.",
+    "sources": [
+      "https://papers.miccai.org/miccai-2025/0362-Paper2169.html",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "mamba-sea",
+    "title": "Mamba-Sea: A Mamba-based Framework with Global-to-Local Sequence Augmentation for Generalizable Medical Image Segmentation",
+    "authors": [
+      {
+        "name": "Zihan Cheng"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Jian Zhang"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Luping Zhou"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2025,
+    "venue_short": "TMI",
+    "venue": "IEEE Transactions on Medical Imaging",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2504.17515"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/orange-czh/Mamba-Sea"
+      }
+    ],
+    "summary": "Global-to-local sequence augmentation improves the domain generalization of Mamba-based medical image segmentation.",
+    "sources": [
+      "https://arxiv.org/abs/2504.17515",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "timo",
+    "title": "Text and Image Are Mutually Beneficial: Enhancing Training-Free Few-Shot Classification with CLIP",
+    "authors": [
+      {
+        "name": "Yayuan Li"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Wenbin Li"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "year": 2025,
+    "venue_short": "AAAI",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "type": "conference",
+    "topics": [
+      "multimodal"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2412.11375"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lyymuwu/TIMO"
+      }
+    ],
+    "summary": "Mutual guidance between text and image representations improves training-free few-shot classification with CLIP.",
+    "sources": [
+      "https://arxiv.org/abs/2412.11375",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "start",
+    "title": "START: A Generalized State Space Model with Saliency-Driven Token-Aware Transformation",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2024,
+    "venue_short": "NeurIPS",
+    "venue": "Advances in Neural Information Processing Systems",
+    "type": "conference",
+    "topics": [
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2410.16020"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/START"
+      }
+    ],
+    "summary": "Saliency-driven token perturbations suppress domain-specific information accumulated in state space models.",
+    "sources": [
+      "https://arxiv.org/abs/2410.16020",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/63b2b056f48653b7cff0d8d233c96a4d-Abstract-Conference.html"
+    ]
+  },
+  {
+    "id": "seta",
+    "title": "SETA: Semantic-Aware Edge-Guided Token Augmentation for Domain Generalization",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2024,
+    "venue_short": "TIP",
+    "venue": "IEEE Transactions on Image Processing",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2403.11792"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/SETA"
+      }
+    ],
+    "summary": "Semantic-aware token augmentation perturbs local edge cues while preserving global shape information for domain generalization.",
+    "sources": [
+      "https://arxiv.org/abs/2403.11792",
+      "https://cs.nju.edu.cn/shiyh/pub.html",
+      "https://lingeringlight.github.io/"
+    ]
+  },
+  {
+    "id": "business-generalization-survey",
+    "title": "基于可泛化模型的复杂商务场景数据分析",
+    "authors": [
+      {
+        "name": "史颖欢",
+        "equal": true
+      },
+      {
+        "name": "郭金涛",
+        "equal": true
+      },
+      {
+        "name": "李泽昆"
+      },
+      {
+        "name": "祁磊"
+      },
+      {
+        "name": "高阳",
+        "corresponding": true
+      }
+    ],
+    "year": 2024,
+    "venue_short": "中国科学基金",
+    "venue": "中国科学基金",
+    "type": "journal",
+    "topics": [
+      "generalization",
+      "multimodal"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Article",
+        "url": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm"
+      }
+    ],
+    "summary": "A survey of generalizable models, multimodal feature fusion, and data analysis in complex business scenarios.",
+    "sources": [
+      "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm",
+      "https://cs.nju.edu.cn/_upload/tpl/00/d8/216/template216/news-24-11-15.htm",
+      "https://lingeringlight.github.io/"
+    ]
+  },
+  {
+    "id": "disentangling-correlations",
+    "title": "Learning Generalizable Models via Disentangling Spurious and Enhancing Potential Correlations",
+    "authors": [
+      {
+        "name": "Na Wang"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2024,
+    "venue_short": "TIP",
+    "venue": "IEEE Transactions on Image Processing",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2401.05752"
+      }
+    ],
+    "summary": "Frequency restriction and feature interaction disentangle spurious correlations and enhance domain-invariant representations.",
+    "sources": [
+      "https://arxiv.org/abs/2401.05752",
+      "https://lingeringlight.github.io/",
+      "https://cs.nju.edu.cn/shiyh/pub.html"
+    ]
+  },
+  {
+    "id": "place-dropout",
+    "title": "PLACE Dropout: A Progressive Layer-wise and Channel-wise Dropout for Domain Generalization",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      },
+      {
+        "name": "Yang Gao"
+      }
+    ],
+    "year": 2023,
+    "venue_short": "TOMM",
+    "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+    "type": "journal",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2112.03676"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/PLACEdropout"
+      }
+    ],
+    "summary": "Progressive layer-wise and channel-wise dropout reduces source-domain overfitting and improves generalization to unseen domains.",
+    "sources": [
+      "https://arxiv.org/abs/2112.03676",
+      "https://dl.acm.org/doi/10.1145/3624015",
+      "https://lingeringlight.github.io/"
+    ]
+  },
+  {
+    "id": "domaindrop",
+    "title": "DomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "year": 2023,
+    "venue_short": "ICCV",
+    "venue": "IEEE/CVF International Conference on Computer Vision",
+    "type": "conference",
+    "topics": [
+      "generalization"
+    ],
+    "selected": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2308.10285"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/DomainDrop"
+      }
+    ],
+    "summary": "A domain discriminator identifies and suppresses unstable feature channels to improve robustness to domain shifts.",
+    "sources": [
+      "https://arxiv.org/abs/2308.10285",
+      "https://lingeringlight.github.io/"
+    ]
+  },
+  {
+    "id": "aloft",
+    "title": "ALOFT: A Lightweight MLP-like Architecture with Dynamic Low-frequency Transform for Domain Generalization",
+    "authors": [
+      {
+        "name": "Jintao Guo"
+      },
+      {
+        "name": "Na Wang"
+      },
+      {
+        "name": "Lei Qi"
+      },
+      {
+        "name": "Yinghuan Shi"
+      }
+    ],
+    "year": 2023,
+    "venue_short": "CVPR",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "conference",
+    "topics": [
+      "generalization"
+    ],
+    "selected": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2303.11674"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/lingeringlight/ALOFT"
+      }
+    ],
+    "summary": "Dynamic low-frequency transforms perturb local texture while preserving global structure in MLP-like visual models.",
+    "sources": [
+      "https://arxiv.org/abs/2303.11674",
+      "https://lingeringlight.github.io/"
+    ]
+  }
+]
