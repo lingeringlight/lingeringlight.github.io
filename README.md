@@ -49,7 +49,7 @@ records keep the year. Research names are bold and venues are bold italic.
 Normal supporting text is at least 16px in dark #202124, with 17px desktop prose.
 Compact white venue badges remain 14px.
 
-The confirmed Ph.D. graduation date is June 2026. The subsequent Yuxiu
+The confirmed Ph.D. graduation date is June 2026. The subsequent
 postdoctoral appointment is recorded as 2026–Present without inventing an
 appointment month. Honors remain at the bottom of the homepage. University
 and school logos are compact. News and awards are displayed in full without

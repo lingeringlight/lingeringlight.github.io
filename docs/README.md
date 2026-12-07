@@ -2,6 +2,8 @@
 
 ## Latest biography, news, and typography refinement
 
+The postdoctoral title is shown without the named appointment program. Research
+Interests now contains its introductory paragraph without the topic list.
 The introduction is now a Short Bio covering current position, degrees,
 visiting experience, and research internship, followed by Research Interests.
 News uses plain bullets, bold bracketed dates, bold research names, and bold
@@ -43,7 +45,7 @@ and the owner's 2026-12-07 CV and follow-up instructions.
   work led by Yayuan Li, with Ze Peng as a coauthor, remains in the verified record.
 - Public primary sources retain precedence for already verified paper titles,
   author order, years, and links where the CV has older metadata.
-- Ph.D. graduation remains June 2026, followed by the NJU Yuxiu appointment. Education
+- Ph.D. graduation remains June 2026, followed by the NJU postdoctoral appointment. Education
   and reviewer years are supplemented from the supplied CV. Private phone/WeChat
   details are not added to the public website.
 - Existing NJU-BrainDecoding and all unrelated repository paths are preserved.

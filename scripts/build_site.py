@@ -292,10 +292,6 @@ def certificates_content(profile: dict) -> str:
 def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
     by_id = {pub["id"]: pub for pub in publications}
     graduation = date.fromisoformat(profile["phd_graduation"] + "-01").strftime("%B %Y")
-    interests = '<ul class="research-list">' + "".join(
-        f'<li>{link("publications/?topic=" + item["id"], item["title"])}'
-        f'<span> — {h(item["detail"])}</span></li>' for item in profile["interests"]
-    ) + "</ul>"
     about = (
         '<section class="content-section about" id="about">' + heading("Short Bio") +
         f'<p>I am a <strong>{h(profile["position"])}</strong> at the '
@@ -314,7 +310,7 @@ def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
         '<strong>large multimodal models</strong>, and <strong>brain decoding</strong>. '
         'I develop robust learning methods for distribution shifts and study how they can support '
         'multimodal understanding and generation, medical image analysis, and cross-subject brain decoding.</p>'
-        + interests + '</section>'
+        '</section>'
     )
     news = '<section class="content-section" id="news">' + heading("News")
     news += news_html(profile["news"])
