@@ -107,21 +107,7 @@
   ],
   "news": [
     {
-      "date": "2026",
-      "text": "I received my Ph.D. in June 2026 and subsequently joined the School of Computer Science, Nanjing University, as a Postdoctoral Researcher.",
-      "emphasis": [
-        {
-          "text": "Ph.D.",
-          "kind": "strong"
-        },
-        {
-          "text": "Postdoctoral Researcher",
-          "kind": "strong"
-        }
-      ]
-    },
-    {
-      "date": "2026",
+      "date": "Dec, 2026",
       "text": "One paper on visual domain generalization (START++) was accepted by IEEE TPAMI.",
       "url": "https://cs.nju.edu.cn/shiyh/pub.html",
       "emphasis": [
@@ -136,20 +122,20 @@
       ]
     },
     {
-      "date": "2026",
-      "text": "One paper on model merging (SVC) was accepted by ICML 2026.",
-      "url": "https://arxiv.org/abs/2602.05536",
+      "date": "Jun, 2026",
+      "text": "I received my Ph.D. in June 2026 and subsequently joined the School of Computer Science, Nanjing University, as a Postdoctoral Researcher.",
       "emphasis": [
         {
-          "text": "model merging (SVC)",
+          "text": "Ph.D.",
           "kind": "strong"
         },
         {
-          "text": "ICML 2026",
-          "kind": "venue"
+          "text": "Postdoctoral Researcher",
+          "kind": "strong"
         }
       ]
     },
+
     {
       "date": "May, 2026",
       "text": "StableMind, our work on source-free cross-subject fMRI decoding, is available on arXiv.",
@@ -180,6 +166,21 @@
         },
         {
           "text": "CVPR 2026",
+          "kind": "venue"
+        }
+      ]
+    },
+    {
+      "date": "Apr, 2026",
+      "text": "One paper on model merging (SVC) was accepted by ICML 2026.",
+      "url": "https://arxiv.org/abs/2602.05536",
+      "emphasis": [
+        {
+          "text": "model merging (SVC)",
+          "kind": "strong"
+        },
+        {
+          "text": "ICML 2026",
           "kind": "venue"
         }
       ]
