@@ -1,6 +1,13 @@
+# Jintao Guo — Academic Homepage
 
-Hi! My name is **Jintao Guo (郭金涛)**. Here is my personal website.
+Built with [Minimal Light](https://github.com/yaoyao-liu/minimal-light), deployed by GitHub Pages.
 
-<!-- ## Statement
+- Main content: `index.md`
+- Profile and links: `_config.yml`
+- Publications: `_data/publications.yml`
+- Layout: `_layouts/homepage.html`
+- Custom styling: `assets/css/custom.css`
 
-© 2023 Hanlin Cai. Published with [GitHub Pages](https://pages.github.com/), powered by [Jekyll](https://jekyllrb.com/), based on the [Minimal Mistakes](https://mademistakes.com/) theme and [Jason Ansel's site](https://github.com/jansel/jansel.github.io). Source code for this website can be found [here](https://github.com/GuangLun2000/GuangLun2000.github.io). -->
+The existing research project pages and attachments remain in this repository.
+
+Local preview: `bundle install`, then `bundle exec jekyll serve`.

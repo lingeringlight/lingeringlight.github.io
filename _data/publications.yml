@@ -1,0 +1,85 @@
+{
+  "main": [
+    {
+      "title": "Unified Multimodal Understanding and Generation Models: Advances, Challenges, and Opportunities",
+      "authors": "Xinjie Zhang<sup>†</sup>, <strong>Jintao Guo</strong><sup>†</sup>, Shanshan Zhao<sup>†</sup>, Minghao Fu, Lunhao Duan, Guo-Hua Wang, Qing-Guo Chen, Zhao Xu, Weihua Luo, Kaifu Zhang.",
+      "conference": "Preprint, 2025",
+      "conference_short": "Preprint",
+      "pdf": "https://arxiv.org/abs/2505.02567",
+      "code": "https://github.com/AIDC-AI/Awesome-Unified-Multimodal-Models"
+    },
+    {
+      "title": "Mamba-Sea: A Mamba-based Framework with Global-to-Local Sequence Augmentation for Generalizable Medical Image Segmentation.",
+      "authors": "Zihan Cheng, <strong>Jintao Guo</strong>, Jian Zhang, Lei Qi, Luping Zhou, Yinghuan Shi, Yang Gao.",
+      "conference": "IEEE Transactions on Medical Imaging (<strong>IEEE TMI</strong>), 2025",
+      "conference_short": "IEEE TMI",
+      "pdf": "https://arxiv.org/abs/2504.17515",
+      "code": "https://github.com/orange-czh/Mamba-Sea"
+    },
+    {
+      "title": "Text and Image Are Mutually Beneficial: Enhancing Training-Free Few-Shot Classification with CLIP.",
+      "authors": "Yayuan Li, <strong>Jintao Guo</strong>, Lei Qi, Wenbin Li, Yinghuan Shi.",
+      "conference": "The Thirty-Ninth Annual AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2025",
+      "conference_short": "AAAI",
+      "pdf": "https://arxiv.org/abs/2412.11375",
+      "code": "https://github.com/lyymuwu/TIMO"
+    },
+    {
+      "title": "START: A Generalized State Space Model with Saliency-Driven Token-Aware Transformation.",
+      "authors": "<strong>Jintao Guo</strong>, Lei Qi, Yinghuan Shi, Yang Gao.",
+      "conference": "The Thirty-eighth Annual Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2024",
+      "conference_short": "NeurIPS",
+      "pdf": "https://arxiv.org/abs/2410.16020",
+      "code": "https://github.com/lingeringlight/START"
+    },
+    {
+      "title": "SETA: Semantic-Aware Edge-Guided Token Augmentation for Domain Generalization.",
+      "authors": "<strong>Jintao Guo</strong>, Lei Qi, Yinghuan Shi, Yang Gao.",
+      "conference": "IEEE Transactions on Image Processing (<strong>IEEE TIP</strong>), 2024",
+      "conference_short": "IEEE TIP",
+      "pdf": "https://arxiv.org/abs/2403.11792",
+      "code": "https://github.com/lingeringlight/SETA"
+    },
+    {
+      "title": "基于可泛化模型的复杂商务场景数据分析",
+      "authors": "史颖欢<sup>†</sup>, <strong>郭金涛</strong><sup>†</sup>, 李泽昆, 祁磊, 高阳.",
+      "conference": "《中国科学基金》",
+      "conference_short": "中国科学基金"
+    },
+    {
+      "title": "Learning Generalizable Models via Disentangling Spurious and Enhancing Potential Correlations.",
+      "authors": "Na Wang, Lei Qi, <strong>Jintao Guo</strong>, Yinghuan Shi, Yang Gao.",
+      "conference": "IEEE Transactions on Image Processing (<strong>IEEE TIP</strong>)",
+      "conference_short": "IEEE TIP",
+      "pdf": "https://arxiv.org/abs/2401.05752",
+      "code": "https://github.com/RubyHoho/DGeneralization/"
+    },
+    {
+      "title": "PLACE dropout: A Progressive Layer-wise and Channel-wise Dropout for Domain Generalization",
+      "authors": "<strong>Jintao Guo</strong>, Lei Qi, Yinghuan Shi, Yang Gao.",
+      "conference": "ACM Transactions on Multimedia Computing Communications and Applications (<strong>ACM TOMM</strong>)",
+      "conference_short": "ACM TOMM",
+      "pdf": "https://arxiv.org/abs/2112.03676",
+      "code": "https://github.com/lingeringlight/PLACEdropout/"
+    },
+    {
+      "title": "DomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization",
+      "authors": "<strong>Jintao Guo</strong>, Lei Qi, Yinghuan Shi.",
+      "conference": "IEEE International Conference on Computer Vision (<strong>ICCV</strong>), 2023",
+      "conference_short": "ICCV",
+      "pdf": "https://arxiv.org/abs/2308.10285",
+      "code": "https://github.com/lingeringlight/DomainDrop/",
+      "others": "<a href=\"https://zhuanlan.zhihu.com/p/652198004\" class=\"btn btn-sm z-depth-0\" target=\"_blank\" rel=\"noopener\">Zhihu</a>"
+    },
+    {
+      "title": "ALOFT: A Lightweight MLP-like Architecture with Dynamic Low-frequency Transform for Domain Generalization",
+      "authors": "<strong>Jintao Guo</strong>, Na Wang, Lei Qi, Yinghuan Shi.",
+      "conference": "IEEE Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2023",
+      "conference_short": "CVPR",
+      "pdf": "https://arxiv.org/abs/2303.11674",
+      "code": "https://github.com/lingeringlight/ALOFT/",
+      "others": "<a href=\"https://zhuanlan.zhihu.com/p/624598279\" class=\"btn btn-sm z-depth-0\" target=\"_blank\" rel=\"noopener\">Zhihu</a>",
+      "image": "/ALOFT.jpg"
+    }
+  ]
+}
