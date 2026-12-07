@@ -1,5 +1,28 @@
 # Preview and validation
 
+## Latest biography, news, and typography refinement
+
+The introduction is now a Short Bio covering current position, degrees,
+visiting experience, and research internship, followed by Research Interests.
+News uses plain bullets, bold bracketed dates, bold research names, and bold
+italic venues. All 17 original records and their links are retained; unknown
+months are not inferred. There are no congratulatory messages for the owner's papers.
+
+Desktop prose is 17px. Normal supporting text, including paper authors, venues,
+dates, awards, navigation, and footer text, is at least 16px, in dark #202124
+or the existing deep blue links. Compact white venue badges are 14px. The former
+light gray small-text styles are removed. All five routes passed overflow and
+normal-text size checks at 375, 768, and 1440px; key views also passed at 390px.
+The browser error log was empty after these checks.
+
+- [Desktop biography](bio-desktop.jpg)
+- [Phone biography](bio-mobile.jpg)
+- [Desktop news](news-desktop.jpg)
+- [Phone news](news-mobile.jpg)
+- [Typography measurements](typography-checks.json)
+
+The earlier validation record follows; its screenshots reflect the preceding revision.
+
 This refinement is based on main commit ff7c2fd75591e5bff5dec2d7a23ad582808ceb92
 and the owner's 2026-12-07 CV and follow-up instructions.
 

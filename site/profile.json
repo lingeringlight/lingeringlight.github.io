@@ -108,83 +108,261 @@
   "news": [
     {
       "date": "2026",
-      "text": "I received my Ph.D. in June 2026 and subsequently joined the School of Computer Science, Nanjing University, as a Yuxiu Postdoctoral Researcher."
+      "text": "I received my Ph.D. in June 2026 and subsequently joined the School of Computer Science, Nanjing University, as a Yuxiu Postdoctoral Researcher.",
+      "emphasis": [
+        {
+          "text": "Ph.D.",
+          "kind": "strong"
+        },
+        {
+          "text": "Yuxiu Postdoctoral Researcher",
+          "kind": "strong"
+        }
+      ]
     },
     {
       "date": "2026",
-      "text": "Our work on token-aware state space modeling, START++, is accepted to IEEE TPAMI.",
-      "url": "https://cs.nju.edu.cn/shiyh/pub.html"
+      "text": "One paper on visual domain generalization (START++) was accepted by IEEE TPAMI.",
+      "url": "https://cs.nju.edu.cn/shiyh/pub.html",
+      "emphasis": [
+        {
+          "text": "visual domain generalization (START++)",
+          "kind": "strong"
+        },
+        {
+          "text": "IEEE TPAMI",
+          "kind": "venue"
+        }
+      ]
     },
     {
       "date": "2026",
-      "text": "Our work on model merging, SVC, is accepted to ICML 2026.",
-      "url": "https://arxiv.org/abs/2602.05536"
+      "text": "One paper on model merging (SVC) was accepted by ICML 2026.",
+      "url": "https://arxiv.org/abs/2602.05536",
+      "emphasis": [
+        {
+          "text": "model merging (SVC)",
+          "kind": "strong"
+        },
+        {
+          "text": "ICML 2026",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "May 2026",
-      "text": "StableMind is available on arXiv: source-free adaptation for cross-subject fMRI decoding.",
-      "url": "https://arxiv.org/abs/2605.02586"
+      "date": "May, 2026",
+      "text": "StableMind, our work on source-free cross-subject fMRI decoding, is available on arXiv.",
+      "url": "https://arxiv.org/abs/2605.02586",
+      "emphasis": [
+        {
+          "text": "StableMind",
+          "kind": "strong"
+        },
+        {
+          "text": "source-free cross-subject fMRI decoding",
+          "kind": "strong"
+        },
+        {
+          "text": "arXiv",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Mar 2026",
-      "text": "Duala is accepted to CVPR 2026.",
-      "url": "https://nju-braindecoding.github.io/papers/duala/"
+      "date": "Mar, 2026",
+      "text": "Our work Duala was accepted by CVPR 2026.",
+      "url": "https://nju-braindecoding.github.io/papers/duala/",
+      "emphasis": [
+        {
+          "text": "Duala",
+          "kind": "strong"
+        },
+        {
+          "text": "CVPR 2026",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "May 2025",
-      "text": "Our survey on unified multimodal understanding and generation models is released.",
-      "url": "https://arxiv.org/abs/2505.02567"
+      "date": "May, 2025",
+      "text": "Our survey on unified multimodal understanding and generation models is available on arXiv.",
+      "url": "https://arxiv.org/abs/2505.02567",
+      "emphasis": [
+        {
+          "text": "unified multimodal understanding and generation models",
+          "kind": "strong"
+        },
+        {
+          "text": "arXiv",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Apr 2025",
-      "text": "Mamba-Sea is accepted to IEEE TMI.",
-      "url": "https://arxiv.org/abs/2504.17515"
+      "date": "Apr, 2025",
+      "text": "Our work Mamba-Sea was accepted by IEEE TMI.",
+      "url": "https://arxiv.org/abs/2504.17515",
+      "emphasis": [
+        {
+          "text": "Mamba-Sea",
+          "kind": "strong"
+        },
+        {
+          "text": "IEEE TMI",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Jan 2025",
-      "text": "Selected for the Doctoral Student Special Program of the CAST Young Talents Support Project (CAAI)."
+      "date": "Jan, 2025",
+      "text": "I was selected for the Doctoral Student Special Program of the CAST Young Talents Support Project (CAAI).",
+      "emphasis": [
+        {
+          "text": "Doctoral Student Special Program of the CAST Young Talents Support Project",
+          "kind": "strong"
+        }
+      ]
     },
     {
-      "date": "Dec 2024",
-      "text": "Awarded the National Scholarship and Outstanding Graduate Model at Nanjing University."
+      "date": "Dec, 2024",
+      "text": "I received the National Scholarship and Outstanding Graduate Model award at Nanjing University.",
+      "emphasis": [
+        {
+          "text": "National Scholarship",
+          "kind": "strong"
+        },
+        {
+          "text": "Outstanding Graduate Model",
+          "kind": "strong"
+        }
+      ]
     },
     {
-      "date": "Dec 2024",
-      "text": "TIMO is accepted to AAAI 2025.",
-      "url": "https://arxiv.org/abs/2412.11375"
+      "date": "Dec, 2024",
+      "text": "Our work TIMO was accepted by AAAI 2025.",
+      "url": "https://arxiv.org/abs/2412.11375",
+      "emphasis": [
+        {
+          "text": "TIMO",
+          "kind": "strong"
+        },
+        {
+          "text": "AAAI 2025",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Sep 2024",
-      "text": "START is accepted to NeurIPS 2024; SETA is accepted to IEEE TIP."
+      "date": "Sep, 2024",
+      "text": "Two papers, START and SETA, were accepted by NeurIPS 2024 and IEEE TIP, respectively.",
+      "emphasis": [
+        {
+          "text": "START",
+          "kind": "strong"
+        },
+        {
+          "text": "SETA",
+          "kind": "strong"
+        },
+        {
+          "text": "NeurIPS 2024",
+          "kind": "venue"
+        },
+        {
+          "text": "IEEE TIP",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Apr 2024",
-      "text": "Our survey on domain generalization in complex business scenarios is accepted by Bulletin of National Natural Science Foundation of China.",
-      "url": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm"
+      "date": "Apr, 2024",
+      "text": "Our survey on domain generalization in complex business scenarios was accepted by Bulletin of National Natural Science Foundation of China.",
+      "url": "https://is.nju.edu.cn/6f/ba/c57748a749498/page.htm",
+      "emphasis": [
+        {
+          "text": "domain generalization in complex business scenarios",
+          "kind": "strong"
+        },
+        {
+          "text": "Bulletin of National Natural Science Foundation of China",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Feb 2024",
-      "text": "Our work on disentangling spurious and enhancing potential correlations is accepted to IEEE TIP.",
-      "url": "https://arxiv.org/abs/2401.05752"
+      "date": "Feb, 2024",
+      "text": "One paper on domain generalization was accepted by IEEE TIP.",
+      "url": "https://arxiv.org/abs/2401.05752",
+      "emphasis": [
+        {
+          "text": "domain generalization",
+          "kind": "strong"
+        },
+        {
+          "text": "IEEE TIP",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Dec 2023",
-      "text": "Awarded the Tencent Scholarship and Outstanding Graduate Student at Nanjing University."
+      "date": "Dec, 2023",
+      "text": "I received the Tencent Scholarship and Outstanding Graduate Student award at Nanjing University.",
+      "emphasis": [
+        {
+          "text": "Tencent Scholarship",
+          "kind": "strong"
+        },
+        {
+          "text": "Outstanding Graduate Student",
+          "kind": "strong"
+        }
+      ]
     },
     {
-      "date": "Sep 2023",
-      "text": "PLACE Dropout is accepted to ACM TOMM.",
-      "url": "https://arxiv.org/abs/2112.03676"
+      "date": "Sep, 2023",
+      "text": "Our work PLACE Dropout was accepted by ACM TOMM.",
+      "url": "https://arxiv.org/abs/2112.03676",
+      "emphasis": [
+        {
+          "text": "PLACE Dropout",
+          "kind": "strong"
+        },
+        {
+          "text": "ACM TOMM",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Jul 2023",
-      "text": "DomainDrop is accepted to ICCV 2023.",
-      "url": "https://arxiv.org/abs/2308.10285"
+      "date": "Jul, 2023",
+      "text": "Our work DomainDrop was accepted by ICCV 2023.",
+      "url": "https://arxiv.org/abs/2308.10285",
+      "emphasis": [
+        {
+          "text": "DomainDrop",
+          "kind": "strong"
+        },
+        {
+          "text": "ICCV 2023",
+          "kind": "venue"
+        }
+      ]
     },
     {
-      "date": "Feb 2023",
-      "text": "ALOFT is accepted to CVPR 2023.",
-      "url": "https://arxiv.org/abs/2303.11674"
+      "date": "Feb, 2023",
+      "text": "Our work ALOFT was accepted by CVPR 2023.",
+      "url": "https://arxiv.org/abs/2303.11674",
+      "emphasis": [
+        {
+          "text": "ALOFT",
+          "kind": "strong"
+        },
+        {
+          "text": "CVPR 2023",
+          "kind": "venue"
+        }
+      ]
     }
   ],
   "honors": [

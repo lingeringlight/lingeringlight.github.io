@@ -43,6 +43,12 @@ CSS lives in **assets/css/academic.css**; the mobile menu and publication filter
 live in **assets/js/academic.js**. Pages remain readable without JavaScript.
 Fonts and paper images are hosted locally.
 
+The homepage has a short biography, a separate research-interest section, and
+plain News bullets. Dates use bold brackets such as [Mar, 2026]; year-only
+records keep the year. Research names are bold and venues are bold italic.
+Normal supporting text is at least 16px in dark #202124, with 17px desktop prose.
+Compact white venue badges remain 14px.
+
 The confirmed Ph.D. graduation date is June 2026. The subsequent Yuxiu
 postdoctoral appointment is recorded as 2026–Present without inventing an
 appointment month. Honors remain at the bottom of the homepage. University

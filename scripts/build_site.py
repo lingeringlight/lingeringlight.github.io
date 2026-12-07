@@ -103,6 +103,11 @@ def load_content() -> tuple[dict, list[dict], dict]:
                 text_field(entry, key, f"profile.{field}[{index}]")
             if "url" in entry:
                 check_url(entry["url"], f"profile.{field}[{index}].url")
+            if field == "news":
+                for mark in entry.get("emphasis", []):
+                    phrase = text_field(mark, "text", "news emphasis")
+                    require(phrase in entry["text"], "news emphasis must match its text")
+                    require(mark.get("kind") in {"strong", "venue"}, "invalid news emphasis")
             for logo in entry.get("logos", []):
                 local_file(text_field(logo, "path", "affiliation logo"), "affiliation logo")
                 text_field(logo, "alt", "affiliation logo")
@@ -245,8 +250,17 @@ def contribution_note() -> str:
 def news_html(items: list[dict]) -> str:
     rows = []
     for item in items:
-        content = link(item["url"], item["text"]) if item.get("url") else h(item["text"])
-        rows.append(f'<li><span class="news-date">{h(item["date"])}</span><span>{content}</span></li>')
+        marks = {mark["text"]: mark["kind"] for mark in item.get("emphasis", [])}
+        pattern = '(' + '|'.join(re.escape(phrase) for phrase in sorted(marks, key=len, reverse=True)) + ')'
+        parts = re.split(pattern, item["text"]) if marks else [item["text"]]
+        content = ''.join(
+            f'<strong><em>{h(part)}</em></strong>' if marks.get(part) == "venue" else
+            f'<strong>{h(part)}</strong>' if marks.get(part) == "strong" else h(part)
+            for part in parts
+        )
+        if item.get("url"):
+            content = f'<a href="{h(item["url"])}">{content}</a>'
+        rows.append(f'<li><strong class="news-date">[{h(item["date"])}]</strong> {content}</li>')
     return '<ul class="news-list">' + "".join(rows) + "</ul>"
 
 
@@ -283,21 +297,26 @@ def home_content(profile: dict, publications: list[dict], assets: dict) -> str:
         f'<span> — {h(item["detail"])}</span></li>' for item in profile["interests"]
     ) + "</ul>"
     about = (
-        '<section class="content-section about" id="about">' + heading("About Me") +
+        '<section class="content-section about" id="about">' + heading("Short Bio") +
         f'<p>I am a <strong>{h(profile["position"])}</strong> at the '
         f'{link(profile["department_url"], profile["department"])}, '
-        f'{link(profile["affiliation_url"], profile["affiliation"])}.</p>'
-        '<p>My research focuses on <strong>brain decoding</strong>, '
-        '<strong>large multimodal models</strong>, and <strong>domain generalization</strong>. '
-        'I study how to learn transferable representations across people, modalities, and domains.</p>'
-        f'<p>I received my Ph.D. from Nanjing University in {h(graduation)} under the supervision of '
+        f'{link(profile["affiliation_url"], profile["affiliation"])}. '
+        f'I received my Ph.D. from Nanjing University in {h(graduation)}, advised by '
         '<a href="https://cs.nju.edu.cn/shiyh/">Prof. Yinghuan Shi</a>. '
-        'I subsequently joined the School of Computer Science as a Yuxiu Postdoctoral Researcher. '
         'I received my B.S. from the '
         '<a href="https://www.ustc.edu.cn/">University of Science and Technology of China</a> in 2020.</p>'
+        '<p>Previously, I was a visiting student at ROSE Lab, Nanyang Technological University '
+        '(Sep.–Dec. 2025), working with Prof. Alex Kot and Prof. Lin Wang. '
+        'I was also a research intern at Alibaba International Digital Commerce Group '
+        '(Jun. 2024–Jan. 2025).</p></section>'
+        '<section class="content-section" id="research-interests">' + heading("Research Interests") +
+        '<p>My research centers on <strong>model generalization</strong>, '
+        '<strong>large multimodal models</strong>, and <strong>brain decoding</strong>. '
+        'I develop robust learning methods for distribution shifts and study how they can support '
+        'multimodal understanding and generation, medical image analysis, and cross-subject brain decoding.</p>'
         + interests + '</section>'
     )
-    news = '<section class="content-section" id="news">' + heading("Recent News")
+    news = '<section class="content-section" id="news">' + heading("News")
     news += news_html(profile["news"])
     news += '</section>'
     papers = ('<section class="content-section" id="selected-publications">' +

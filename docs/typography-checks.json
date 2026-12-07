@@ -1,0 +1,99 @@
+{
+  "bodyDesktop": "17px",
+  "bodyMobile": "16px",
+  "supportingTextMinimum": "16px",
+  "supportingTextColor": "#202124",
+  "compactWhiteVenueBadges": "14px",
+  "routes": [
+    {
+      "overflow": false,
+      "page": "/",
+      "smallText": 0,
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "page": "/publications/",
+      "smallText": 0,
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "page": "/projects/",
+      "smallText": 0,
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "page": "/service/",
+      "smallText": 0,
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "page": "/certificates/",
+      "smallText": 0,
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "page": "/",
+      "smallText": 0,
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "page": "/publications/",
+      "smallText": 0,
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "page": "/projects/",
+      "smallText": 0,
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "page": "/service/",
+      "smallText": 0,
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "page": "/certificates/",
+      "smallText": 0,
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "page": "/",
+      "smallText": 0,
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "page": "/publications/",
+      "smallText": 0,
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "page": "/projects/",
+      "smallText": 0,
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "page": "/service/",
+      "smallText": 0,
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "page": "/certificates/",
+      "smallText": 0,
+      "width": 1440
+    }
+  ]
+}

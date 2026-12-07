@@ -18,6 +18,14 @@ The plain-list presentation of funded research projects references
 Project participation, roles, and dates come from the owner's CV, rather than
 the supervisor's roles or funding periods.
 
+The short biography, separate research-interest section, and plain news list
+also reference the presentation of
+[Jingyi Ning](https://jingyinju.github.io/),
+[Yuanqi Li](https://www.njumeta.com/liyq/), and
+[Peirui Cao](https://caopeirui.github.io/).
+Their personal content and news announcements are not copied. The biography
+uses the owner's confirmed education, appointment, visiting, and internship records.
+
 The existing repository's MIT license and original copyright notice remain
 unchanged for the earlier theme and assets.
 
