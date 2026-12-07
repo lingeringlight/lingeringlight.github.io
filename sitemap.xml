@@ -1,21 +1,7 @@
----
-layout: nil
----
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-      <loc>https://lingeringlight.github.io/</loc>
-    </url>
-    <url>
-      <loc>https://lingeringlight.github.io/publications/</loc>
-    </url>    
-
-    {% comment %}
-    {% for post in site.posts %}
-    <url>
-        <loc>{{ site.url }}{{ post.url }}</loc>
-    </url>
-    {% endfor %}
-    {% endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lingeringlight.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://lingeringlight.github.io/publications/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://lingeringlight.github.io/projects/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://lingeringlight.github.io/service/</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
-
