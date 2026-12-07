@@ -1,0 +1,89 @@
+{
+  "stablemind": {
+    "path": "assets/images/papers/stablemind.png",
+    "source_url": "https://raw.githubusercontent.com/lingeringlight/lingeringlight.github.io/main/NJU-BrainDecoding/images/papers/stablemind/image1.png",
+    "paper_url": "https://nju-braindecoding.github.io/papers/stablemind/",
+    "alt": "StableMind framework for cross-subject fMRI decoding.",
+    "attribution": "Original figure from the authors’ StableMind project page, mirrored in the existing personal homepage repository.",
+    "width": 2000,
+    "height": 995,
+    "format": "PNG",
+    "bytes": 398751,
+    "sha256": "2b5a632968f0677a6218b354a0acbbc11e126c676354ed5b414033079fc3ff3c",
+    "transformed": false
+  },
+  "duala": {
+    "path": "assets/images/papers/duala.png",
+    "source_url": "https://raw.githubusercontent.com/lingeringlight/lingeringlight.github.io/main/NJU-BrainDecoding/images/papers/duala/image2.png",
+    "paper_url": "https://nju-braindecoding.github.io/papers/duala/",
+    "alt": "Duala framework for stimulus-level and subject-level alignment.",
+    "attribution": "Original framework figure from the authors’ Duala project page, mirrored in the existing personal homepage repository.",
+    "width": 1269,
+    "height": 515,
+    "format": "PNG",
+    "bytes": 1040189,
+    "sha256": "17463fe11d66986a6c01f4998b28d0664b44436f2e9a695be807b4293065eda4",
+    "transformed": false
+  },
+  "start-plus-plus": {
+    "path": null,
+    "source_url": null,
+    "paper_url": null,
+    "alt": null,
+    "attribution": null,
+    "note": "No authentic public figure confirmed. Use a typographic paper or venue cover; do not reuse START’s figure as a START++ figure."
+  },
+  "unified-multimodal-survey": {
+    "path": "assets/images/papers/survey.png",
+    "source_url": "https://raw.githubusercontent.com/ATH-MaaS/Awesome-Unified-Multimodal-Models/main/figures/unified_model.png",
+    "paper_url": "https://arxiv.org/abs/2505.02567",
+    "repository_url": "https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models",
+    "alt": "Classification of architectures for unified multimodal understanding and generation.",
+    "attribution": "Original architecture taxonomy figure from the survey authors’ official repository. The earlier AIDC-AI repository URL redirects to ATH-MaaS.",
+    "width": 4555,
+    "height": 2455,
+    "format": "PNG",
+    "bytes": 935253,
+    "sha256": "66f5f21d6625da201e43aa3a4449c3f945fb4d14e33083a9c9df6b6bb6f22483",
+    "transformed": false
+  },
+  "start": {
+    "path": "assets/images/papers/start.png",
+    "source_url": "https://arxiv.org/html/2410.16020v1/Framework.png",
+    "paper_url": "https://arxiv.org/abs/2410.16020",
+    "alt": "Overview of the START framework with saliency-driven token-aware transformation.",
+    "attribution": "Figure 2 from the authors’ START paper, arXiv version 1.",
+    "width": 1531,
+    "height": 753,
+    "format": "PNG",
+    "bytes": 220898,
+    "sha256": "0bacd6382a0ad93c2008b21c2fa25a28ecb2a34280d3caa0e61d401f9f11f797",
+    "transformed": false
+  },
+  "seta": {
+    "path": "assets/images/papers/seta.png",
+    "source_url": "https://arxiv.org/html/2403.11792v2/Framework.png",
+    "paper_url": "https://arxiv.org/abs/2403.11792",
+    "alt": "SETA framework with activation-based edge token selection, shape token shuffling, and token mixing.",
+    "attribution": "Figure 2 from the authors’ SETA paper, arXiv version 2, accepted by IEEE TIP 2024.",
+    "width": 1571,
+    "height": 832,
+    "format": "PNG",
+    "bytes": 296050,
+    "sha256": "810f13503da0766100a45fb594ca595200bea517a3908ee6f7bc83d31828633a",
+    "transformed": false
+  },
+  "aloft": {
+    "path": "assets/images/papers/aloft.png",
+    "source_url": "https://raw.githubusercontent.com/lingeringlight/lingeringlight.github.io/main/ALOFT.jpg",
+    "paper_url": "https://arxiv.org/abs/2303.11674",
+    "alt": "ALOFT research figure from the original personal homepage.",
+    "attribution": "Original ALOFT figure already published in the personal homepage repository. The source file has a .jpg extension but PNG file content; destination extension corrected without changing its bytes.",
+    "width": 2084,
+    "height": 1600,
+    "format": "PNG",
+    "bytes": 461385,
+    "sha256": "24a3a56f4658d88e0b42bb466ba7beebb0e93cabf38cd136872cf01aeccc6368",
+    "transformed": false
+  }
+}
