@@ -429,7 +429,6 @@ def layout(profile: dict, page: str, body: str) -> str:
         "knowsAbout": [item["title"] for item in profile["interests"]],
     }
     schema = json.dumps(person, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    year = profile["updated"][:4]
     profile_heading = "h1" if page == "home" else "h2"
     verification = (f'<meta name="google-site-verification" content="{h(profile["google_verify"])}">'
                     if profile.get("google_verify") else '')
@@ -489,10 +488,6 @@ def layout(profile: dict, page: str, body: str) -> str:
     </aside>
     <main class="content" id="main-content" tabindex="-1">
       {body}
-      <footer class="footer">
-        <p>© {year} {h(profile["name"])} · Updated {h(profile["updated"])}</p>
-        <p>Design inspired by <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> · <a href="https://github.com/lingeringlight/lingeringlight.github.io">Source</a></p>
-      </footer>
     </main>
   </div>
 </body>
