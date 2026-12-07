@@ -1,5 +1,16 @@
 # Attribution and third-party notices
 
+## Contact and profile icons
+
+The envelope, Google Scholar, and GitHub icons are from
+[Font Awesome Free 7.3.1](https://github.com/FortAwesome/Font-Awesome), by
+Fonticons, Inc., under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Original attribution comments remain in the SVG files and their inline copies.
+The icon artwork is unchanged; accessibility attributes are added when rendering.
+The distribution license is retained in licenses/fontawesome-free.txt.
+Google Scholar and GitHub marks identify the linked services and retain their
+respective trademark owners' rights.
+
 ## Layout and design
 
 The redesigned pages take visual inspiration from

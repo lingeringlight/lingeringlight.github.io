@@ -56,8 +56,10 @@ strong { font-weight: 650; }
 .affiliation { margin: 0 0 3px; font-size: 16px; line-height: 1.7; }
 .university { font-size: 16px; font-weight: 600; }
 .profile-divider { width: 44px; height: 1px; background: #cddce6; border: none; margin: 21px auto 15px; }
-.profile-email { display: inline-block; font-size: 16px; white-space: normal; overflow-wrap: anywhere; }
-.social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 17px; margin: 8px 0 0; font-size: 16px; }
+.social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+.social-icon { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; color: var(--ink); line-height: 1; }
+.social-icon svg { display: block; width: 26px; height: 26px; }
+.social-icon:hover { color: var(--link); background: var(--tint); text-decoration: none; }
 .location { margin: 13px 0 0; font-size: 16px; color: var(--muted); }
 .content { min-width: 0; padding-bottom: 32px; }
 .content-section { margin: 0 0 37px; }
@@ -178,7 +180,6 @@ sup { font-size: .7em; line-height: 0; }
   .affiliation { margin: 3px 0 0; font-size: 16px; }
   .university { font-size: 16px; }
   .profile-divider { display: none; }
-  .profile-email { margin-top: 8px; }
   .social-links { justify-content: flex-start; margin-top: 4px; font-size: 16px; }
   .location { display: none; }
   .publication.selected { grid-template-columns: 176px minmax(0,1fr); gap: 22px; }
@@ -202,7 +203,6 @@ sup { font-size: .7em; line-height: 0; }
   .position-cn { font-size: 16px; }
   .affiliation { font-size: 16px; line-height: 1.6; }
   .university { font-size: 16px; }
-  .profile-email { font-size: 16px; margin-top: 6px; }
   .social-links { gap: 12px; font-size: 16px; }
   body { font-size: 16px; line-height: 1.72; }
   h2 { font-size: 26px; }
@@ -240,7 +240,6 @@ sup { font-size: .7em; line-height: 0; }
   .paper-summary { display: block; font-size: 16px; }
   .profile { grid-template-columns: 96px minmax(0,1fr); gap: 15px; }
   .portrait { width: 94px; height: 94px; }
-  .profile-email { font-size: 16px; }
   .profile-name { font-size: 26px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -266,14 +265,14 @@ sup { font-size: .7em; line-height: 0; }
 .paper-title, .publication.compact .paper-title { font-size: 18px; }
 .paper-authors, .publication.compact .paper-authors, .paper-venue, .publication.compact .paper-venue, .paper-summary, .paper-links a { font-size: 16px; }
 .filter-options button, .filter-status, .news-list li, .research-list li, .honor-list li { font-size: 16px; }
-.position-cn, .profile-email, .social-links { font-size: 16px; }
+.position-cn { font-size: 16px; }
 .project-hub-link { margin-bottom: 24px; }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .publication.selected, .publication.compact { grid-template-columns: 1fr; gap: 12px; }
   .paper-summary { display: block; }
   .position, .affiliation, .university { font-size: 16px; }
-  .position-cn, .profile-email, .social-links { font-size: 16px; }
+  .position-cn { font-size: 16px; }
   .experience-list .period { font-size: 16px; }
   .experience-list strong, .experience-list .institution { font-size: 16px; }
   .experience-list small, .honor-list small, .contribution-note { font-size: 16px; }

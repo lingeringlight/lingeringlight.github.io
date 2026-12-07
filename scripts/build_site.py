@@ -169,7 +169,8 @@ def load_content() -> tuple[dict, list[dict], dict]:
             require(hashlib.sha256(path.read_bytes()).hexdigest() == asset["sha256"],
                     f"{pid}: image differs from the recorded source")
     for path in ("assets/css/academic.css", "assets/js/academic.js",
-                 "assets/fonts/academic/CrimsonPro.ttf"):
+                 "assets/fonts/academic/CrimsonPro.ttf", "assets/icons/envelope.svg",
+                 "assets/icons/google-scholar.svg", "assets/icons/github.svg"):
         local_file(path, "site asset")
     return profile, publications, assets
 
@@ -177,6 +178,20 @@ def load_content() -> tuple[dict, list[dict], dict]:
 def link(url: str, label: str, css: str = "") -> str:
     class_attr = f' class="{h(css)}"' if css else ""
     return f'<a href="{h(url)}"{class_attr}>{h(label)}</a>'
+
+
+def profile_icon_links(profile: dict) -> str:
+    links = []
+    for url, label, name in (
+        ('mailto:' + profile['email'], 'Email: ' + profile['email'], 'envelope'),
+        (profile['scholar'], 'Google Scholar', 'google-scholar'),
+        (profile['github'], 'GitHub', 'github'),
+    ):
+        icon = (ROOT / 'assets/icons' / (name + '.svg')).read_text(encoding='utf-8').strip()
+        icon = icon.replace('<svg ', '<svg aria-hidden="true" focusable="false" ', 1)
+        links.append(f'<a class="social-icon" href="{h(url)}" '
+                     f'aria-label="{h(label)}" title="{h(label)}">{icon}</a>')
+    return '<nav class="social-links" aria-label="Contact and profiles">' + ''.join(links) + '</nav>'
 
 
 def heading(title: str, url: str = "", label: str = "") -> str:
@@ -481,8 +496,7 @@ def layout(profile: dict, page: str, body: str) -> str:
         <p class="affiliation">{link(profile["department_url"], profile["department"])}</p>
         <p class="affiliation university">{link(profile["affiliation_url"], profile["affiliation"])}</p>
         <hr class="profile-divider">
-        {link('mailto:' + profile["email"], profile["email"], 'profile-email')}
-        <div class="social-links">{link(profile["scholar"], 'Google Scholar')}{link(profile["github"], 'GitHub')}</div>
+        {profile_icon_links(profile)}
         <p class="location">Nanjing, China</p>
       </div>
     </aside>

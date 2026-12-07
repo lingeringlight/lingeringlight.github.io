@@ -1,0 +1,110 @@
+[
+  {
+    "links": [
+      {
+        "height": 43.994140625,
+        "href": "mailto:guojintao@smail.nju.edu.cn",
+        "iconWidth": 25.994873046875,
+        "label": "Email: guojintao@smail.nju.edu.cn",
+        "text": "",
+        "title": "Email: guojintao@smail.nju.edu.cn",
+        "top": 573.40087890625,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://scholar.google.com/citations?user=K4lrdKc_YLUC",
+        "iconWidth": 25.994873046875,
+        "label": "Google Scholar",
+        "text": "",
+        "title": "Google Scholar",
+        "top": 573.40087890625,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://github.com/lingeringlight",
+        "iconWidth": 25.994873046875,
+        "label": "GitHub",
+        "text": "",
+        "title": "GitHub",
+        "top": 573.40087890625,
+        "width": 43.994140625
+      }
+    ],
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "links": [
+      {
+        "height": 43.994140625,
+        "href": "mailto:guojintao@smail.nju.edu.cn",
+        "iconWidth": 25.994873046875,
+        "label": "Email: guojintao@smail.nju.edu.cn",
+        "text": "",
+        "title": "Email: guojintao@smail.nju.edu.cn",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://scholar.google.com/citations?user=K4lrdKc_YLUC",
+        "iconWidth": 25.994873046875,
+        "label": "Google Scholar",
+        "text": "",
+        "title": "Google Scholar",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://github.com/lingeringlight",
+        "iconWidth": 25.994873046875,
+        "label": "GitHub",
+        "text": "",
+        "title": "GitHub",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      }
+    ],
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "links": [
+      {
+        "height": 43.994140625,
+        "href": "mailto:guojintao@smail.nju.edu.cn",
+        "iconWidth": 25.994873046875,
+        "label": "Email: guojintao@smail.nju.edu.cn",
+        "text": "",
+        "title": "Email: guojintao@smail.nju.edu.cn",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://scholar.google.com/citations?user=K4lrdKc_YLUC",
+        "iconWidth": 25.994873046875,
+        "label": "Google Scholar",
+        "text": "",
+        "title": "Google Scholar",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      },
+      {
+        "height": 43.994140625,
+        "href": "https://github.com/lingeringlight",
+        "iconWidth": 25.994873046875,
+        "label": "GitHub",
+        "text": "",
+        "title": "GitHub",
+        "top": 266.864013671875,
+        "width": 43.994140625
+      }
+    ],
+    "overflow": false,
+    "width": 375
+  }
+]

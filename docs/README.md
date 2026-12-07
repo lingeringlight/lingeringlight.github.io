@@ -1,5 +1,17 @@
 # Preview and validation
 
+## Contact and profile icons
+
+Email, Google Scholar, and GitHub are now three local SVG icon links. Each has
+an accessible name, a native hover title, and a 44 × 44px hit area containing
+a 26px icon. Original link destinations are preserved. Checks at 375, 390, and
+1440px found all three icons on one row without horizontal overflow. Tab moves
+from Email to Google Scholar correctly, and the browser error log was empty.
+
+- [Desktop icons](contact-icons-desktop.jpg)
+- [Phone layout](contact-icons-mobile.jpg)
+- [Icon measurements and link targets](contact-icon-checks.json)
+
 ## Latest biography, news, and typography refinement
 
 The postdoctoral title is shown without the named appointment program. Research
