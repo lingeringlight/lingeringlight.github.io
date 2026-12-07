@@ -1,0 +1,14 @@
+{% assign news_by_year = site.news | sort: "order" | group_by: "year" %}
+<section class="my-3 bg-white shadow-sm rounded-xl" id="news">
+<h2 class="h6 p-3 mb-0 border-bottom border-gray"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
+<div class="px-3 pb-2 small">
+{% for year in news_by_year %}
+<div class="media py-2 {% unless forloop.first %}border-top border-gray{% endunless %}">
+<div class="mr-3 text-muted my-1">{{ year.name }}</div>
+<div class="media-body">
+{% for item in year.items %}
+<div class="my-1 d-flex news-entry"><div class="pr-3">{{ item.title }}</div><div class="ml-auto text-muted no-break"><i>{{ item.date | date: "%b" }}</i></div></div>
+{% endfor %}
+</div></div>
+{% endfor %}
+</div></section>

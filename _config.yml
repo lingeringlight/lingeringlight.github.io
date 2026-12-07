@@ -1,25 +1,11 @@
-# Academic homepage · Minimal Light
 title: "Jintao Guo (郭金涛)"
-position: "Ph.D. Student"
-affiliation: "Nanjing University"
-affiliation_link: "https://www.nju.edu.cn/"
-email: "guojintao (at) smail.nju.edu.cn"
-description: "Jintao Guo’s academic homepage at Nanjing University. Research, publications, news, honors, and academic services."
-keywords: "Jintao Guo, 郭金涛, Nanjing University, computer vision, domain generalization"
 url: "https://lingeringlight.github.io"
 baseurl: ""
-canonical: "https://lingeringlight.github.io/"
-google_scholar: "https://scholar.google.com/citations?user=K4lrdKc_YLUC"
-github_link: "https://github.com/lingeringlight"
-avatar: "/jintao_p6.jpg"
-favicon: "/assets/img/favicon.png"
-favicon_dark: "/assets/img/favicon-dark.png"
-enable_footnote: true
-auto_dark_mode: true
-font: "Serif"
 timezone: "Asia/Shanghai"
 markdown: "kramdown"
 highlighter: "rouge"
+description: "Jintao Guo’s academic homepage at Nanjing University. Research, publications, news, honors, and academic services."
 google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
-owner: {"name":"Jintao Guo","avatar":"jintao.jpg","email":"guojintao@smail.nju.edu.cn","github":"lingeringlight","scholar":"https://scholar.google.com/citations?user=K4lrdKc_YLUC"}
-exclude: ["Gemfile","Gemfile.lock","README.md","LICENSE","LICENSE-minimal-light","original-index.md","scripts","node_modules","package.json","package-lock.json"]
+collections: ["publications","news"]
+permalink: "/:categories/:title"
+exclude: ["Gemfile","Gemfile.lock","README.md","LICENSE","LICENSE-minimal-light","LICENSE-academic-homepage","scripts","node_modules","package.json","package-lock.json"]

@@ -1,13 +1,14 @@
 # Jintao Guo — Academic Homepage
 
-Built with [Minimal Light](https://github.com/yaoyao-liu/minimal-light), deployed by GitHub Pages.
+Built with [academic-homepage](https://github.com/luost26/academic-homepage) by luost26 and deployed with GitHub Pages.
 
-- Main content: `index.md`
-- Profile and links: `_config.yml`
-- Publications: `_data/publications.yml`
-- Layout: `_layouts/homepage.html`
-- Custom styling: `assets/css/custom.css`
+- Profile, education, awards: _data/profile.yml
+- News: _news/
+- Publications: _publications/
+- Navigation: _data/navigation.yml
+- Layout: _layouts/academic.html
+- Styling: assets/css/academic-global.css and assets/css/academic-custom.css
 
-The existing research project pages and attachments remain in this repository.
+Existing research project pages, images, and attachments are preserved.
 
-Local preview: `bundle install`, then `bundle exec jekyll serve`.
+Local preview: bundle install, then bundle exec jekyll serve.

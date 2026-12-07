@@ -1,0 +1,19 @@
+---
+layout: academic
+title: Publications
+navbar_title: Publications
+permalink: /publications/
+---
+{% assign pubs_by_year = site.publications | sort: "order" | group_by: "year" %}
+<div class="row"><div class="col-12 col-lg-10">
+{% for year in pubs_by_year %}
+<h1 class="h3 pt-4 publication-year" id="year-{{ year.name }}">{{ year.name }}</h1>
+<div class="my-0 p-0 bg-white shadow-sm rounded-xl">
+{% for item in year.items %}{% include academic/widgets/publication_item.html item=item hide_bottom_border=forloop.last %}{% endfor %}
+</div>
+{% endfor %}
+</div>
+<aside class="col-2 d-none d-lg-block" aria-label="Publication years">
+<nav class="nav nav-pills flex-column sticky-top" style="top: 80px">
+{% for year in pubs_by_year %}<a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+</nav></aside></div>

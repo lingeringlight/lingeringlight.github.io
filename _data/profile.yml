@@ -1,0 +1,66 @@
+{
+  "primary_name": "Jintao Guo<br><span class=\"chinese-name\">郭金涛</span>",
+  "secondary_name": "郭金涛",
+  "navbar_name": "Jintao Guo",
+  "positions": [
+    {
+      "name": "Ph.D. Student"
+    },
+    {
+      "name": "Nanjing University"
+    }
+  ],
+  "email": "guojintao@smail.nju.edu.cn",
+  "gscholar": "K4lrdKc_YLUC",
+  "github": "lingeringlight",
+  "short_bio_text_justify": false,
+  "short_bio": "<p>I am currently a third-year PhD student in <a href=\"https://cs.nju.edu.cn/main.htm\">Department of Computer Science and Technology</a> at <a href=\"https://www.nju.edu.cn/\">Nanjing University</a> and a member of <a href=\"https://cs.nju.edu.cn/rl/index.htm\">Reasoning &amp; Learning Group</a>, fortunately supervised by <a href=\"https://cs.nju.edu.cn/shiyh/index.htm\">Prof. Yinghuan Shi</a>. <br>I received my B.Eng. degree from <a href=\"https://www.ustc.edu.cn/\">University of Science and Technology of China</a> in June 2020. In September 2020, I was admitted to study for a M.Eng. degree in Nanjing University.</p>\n",
+  "portrait_url": "/jintao_p6.jpg",
+  "education": [
+    {
+      "name": "Nanjing University",
+      "dept": "Department of Computer Science and Technology",
+      "position": "Ph.D. Student<br>Admitted to the M.Eng. program in Sep. 2020",
+      "date": ""
+    },
+    {
+      "name": "University of Science and Technology of China",
+      "position": "B.Eng.",
+      "date": "Jun. 2020"
+    }
+  ],
+  "awards": [
+    {
+      "name": "<strong>The First Doctoral Student Special Program of The Young Talents Support Project of China Association for Science and Technology</strong>, Chinese Association for Artificial Intelligence",
+      "date": "2025"
+    },
+    {
+      "name": "<strong>National Scholarship</strong>, Nanjing University",
+      "date": "2024"
+    },
+    {
+      "name": "<strong>Outstanding Graduate Model</strong>, Nanjing University",
+      "date": "2024"
+    },
+    {
+      "name": "<strong>Tencent Scholarship</strong>, Nanjing University",
+      "date": "2023"
+    },
+    {
+      "name": "<strong>Outstanding Graduate Student</strong>, Nanjing University",
+      "date": "2023"
+    },
+    {
+      "name": "<strong>Academic Scholarship for Master</strong>, Nanjing University",
+      "date": "2020, 2021"
+    },
+    {
+      "name": "<strong>Scholarship for Talented Students</strong>, University of Science and Technology of China",
+      "date": "2016, 2018, 2019"
+    },
+    {
+      "name": "<strong>Freshman Seminar Outstanding Paper Award</strong>, University of Science and Technology of China",
+      "date": "2016"
+    }
+  ]
+}

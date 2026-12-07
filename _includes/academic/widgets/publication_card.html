@@ -1,0 +1,4 @@
+<section class="my-3 p-0 bg-white shadow-sm rounded-xl" id="publications">
+<h2 class="h6 border-bottom border-gray p-3 mb-0"><i class="fas fa-book-open" aria-hidden="true"></i> Publications <a class="float-right font-weight-normal" href="{{ '/publications/' | relative_url }}">View all</a></h2>
+{% for item in include.publications %}{% include academic/widgets/publication_item.html item=item hide_bottom_border=forloop.last %}{% endfor %}
+</section>

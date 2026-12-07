@@ -1,0 +1,20 @@
+html { scroll-padding-top: 80px; }
+body { overflow-wrap: break-word; }
+.small { font-size: .875rem; }
+.chinese-name { display: inline-block; margin-top: 6px; font-size: 1.05rem; font-weight: 400; }
+.figure-img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: .6rem; }
+.rounded-circle { object-fit: cover; }
+.email-text { font-size: 14px; letter-spacing: -.4px; overflow-wrap: anywhere; }
+.venue-label { font-size: .875rem; font-weight: 700; color: #496579; text-align: center; padding: .7rem; background: #f0f4f7; border-radius: .5rem; width: 100%; }
+.publication-copy h5 { font-size: 1.05rem; line-height: 1.4; }
+.publication-authors { line-height: 1.5; }
+.publication-copy .abstract-links a { display: inline-block; margin: 4px 10px 0 0; }
+.publication-year { scroll-margin-top: 80px; }
+.news-entry + .news-entry { margin-top: .7rem !important; }
+.card-body .media .d-flex { gap: .25rem; flex-wrap: wrap; }
+.card-body .media .no-break { margin-left: 0 !important; }
+@media (max-width: 767.98px) {
+body { padding-top: 4.5rem; }
+.publication-copy { padding: 1.1rem 1.5rem !important; }
+aside .sticky-top { position: static; }
+}

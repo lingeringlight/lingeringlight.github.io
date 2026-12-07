@@ -1,0 +1,16 @@
+---
+layout: academic
+title: Homepage
+navbar_title: Home
+---
+<div class="row">
+<aside class="col-lg-3 col-md-4" aria-label="Profile">{% include academic/widgets/profile_card_mini.html %}</aside>
+<div class="col-lg-9 col-md-8">
+{% include academic/widgets/profile_card_bio_only.html %}
+{% include academic/widgets/experience_card.html %}
+{% include academic/widgets/news_card.html %}
+{% assign pubs = site.publications | sort: "order" %}
+{% include academic/widgets/publication_card.html publications=pubs %}
+{% include academic/services.html %}
+{% include academic/correspondence.html %}
+</div></div>
