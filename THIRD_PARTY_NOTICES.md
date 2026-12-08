@@ -57,8 +57,19 @@ They have not been redrawn or substituted with figures from other work.
 The sources, titles, original dimensions, and file hashes are recorded in
 site/asset_sources.json; each displayed paper links to its original source.
 
-The START++ tile is typographic, since no original public figure was verified.
-It is not an experimental visualization.
+START++ uses Figure 2 from the owner's supplied proof bundle (the clean
+manuscript on PDF page 53, paper page 8). DCON uses the complete Figure 2 raster
+image embedded on page 3 of the owner's supplied paper. MEDU uses its original
+framework region from page 4 of the MICCAI open-access PDF. These figures are
+extracted or rendered without redrawing. The supplied full PDFs are not part
+of the published website; source checksums and figure locations are recorded
+in site/asset_sources.json.
+
+The unified multimodal survey uses the authors' development timeline. The
+business-data survey uses its original Figure 2 roadmap of challenges and
+future directions. SVC uses its original method concept diagram. The other
+research previews prioritize complete framework figures. Selection provenance
+is also summarized in docs/figure-selection.json.
 
 Research figures, personal photos, and publication content retain the rights
 of their respective authors and publishers; the site's software license does

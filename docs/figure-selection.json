@@ -1,0 +1,122 @@
+[
+  {
+    "id": "duala",
+    "title": "Duala: Dual-Level Alignment of Subjects and Stimuli for Cross-Subject fMRI Decoding",
+    "path": "assets/images/papers/duala-framework.png",
+    "selection": "framework",
+    "figure": 3,
+    "source": "https://arxiv.org/html/2603.07625v1/fig/fig3.png"
+  },
+  {
+    "id": "start-plus-plus",
+    "title": "Token-Aware State Space Modeling for Visual Domain Generalization",
+    "path": "assets/images/papers/start-plus-plus-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "TPAMI-2025-11-3434.R1_Proof_hi.pdf"
+  },
+  {
+    "id": "svc",
+    "title": "When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging",
+    "path": "assets/images/papers/svc-method.png",
+    "selection": "method-overview",
+    "figure": 1,
+    "source": "https://arxiv.org/html/2602.05536v2/fig1V2.png"
+  },
+  {
+    "id": "dcon",
+    "title": "A hybrid dual-augmentation constraint framework for single-source domain generalization in medical image segmentation",
+    "path": "assets/images/papers/dcon-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "main.pdf"
+  },
+  {
+    "id": "unified-multimodal-survey",
+    "title": "Unified Multimodal Understanding and Generation Models: Advances, Challenges, and Opportunities",
+    "path": "assets/images/papers/multimodal-survey-timeline.jpg",
+    "selection": "development-timeline",
+    "figure": 1,
+    "source": "https://raw.githubusercontent.com/ATH-MaaS/Awesome-Unified-Multimodal-Models/main/figures/papers.jpg"
+  },
+  {
+    "id": "medu",
+    "title": "Fusing Dual Encoders: Single-source Domain Generalization with Extremely Few Annotations",
+    "path": "assets/images/papers/medu-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://papers.miccai.org/miccai-2025/paper/2169_paper.pdf"
+  },
+  {
+    "id": "mamba-sea",
+    "title": "Mamba-Sea: A Mamba-based Framework with Global-to-Local Sequence Augmentation for Generalizable Medical Image Segmentation",
+    "path": "assets/images/papers/mamba-sea-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2504.17515v1/picture/framework.drawio.png"
+  },
+  {
+    "id": "timo",
+    "title": "Text and Image Are Mutually Beneficial: Enhancing Training-Free Few-Shot Classification with CLIP",
+    "path": "assets/images/papers/timo-framework.png",
+    "selection": "framework",
+    "figure": 3,
+    "source": "https://arxiv.org/html/2412.11375v1/Overview_v3.png"
+  },
+  {
+    "id": "start",
+    "title": "START: A Generalized State Space Model with Saliency-Driven Token-Aware Transformation",
+    "path": "assets/images/papers/start.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2410.16020v1/Framework.png"
+  },
+  {
+    "id": "seta",
+    "title": "SETA: Semantic-Aware Edge-Guided Token Augmentation for Domain Generalization",
+    "path": "assets/images/papers/seta.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2403.11792v2/Framework.png"
+  },
+  {
+    "id": "business-generalization-survey",
+    "title": "基于可泛化模型的复杂商务场景数据分析",
+    "path": "assets/images/papers/business-survey-roadmap.png",
+    "selection": "research-roadmap",
+    "figure": 2,
+    "source": "https://is.nju.edu.cn/_upload/article/images/26/a3/330e3d2744fd922f87a9a3bd3119/fed7063d-fffd-494f-a386-4ec2bafb8bda.png"
+  },
+  {
+    "id": "disentangling-correlations",
+    "title": "Learning Generalizable Models via Disentangling Spurious and Enhancing Potential Correlations",
+    "path": "assets/images/papers/disentangling-correlations-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2401.05752v1/2.png"
+  },
+  {
+    "id": "place-dropout",
+    "title": "PLACE Dropout: A Progressive Layer-wise and Channel-wise Dropout for Domain Generalization",
+    "path": "assets/images/papers/place-dropout-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2112.03676v2/Framework.png"
+  },
+  {
+    "id": "domaindrop",
+    "title": "DomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization",
+    "path": "assets/images/papers/domaindrop-framework.png",
+    "selection": "framework",
+    "figure": 2,
+    "source": "https://arxiv.org/html/2308.10285v1/Framework.png"
+  },
+  {
+    "id": "aloft",
+    "title": "ALOFT: A Lightweight MLP-like Architecture with Dynamic Low-frequency Transform for Domain Generalization",
+    "path": "assets/images/papers/aloft-framework.png",
+    "selection": "framework",
+    "figure": 3,
+    "source": "https://arxiv.org/html/2303.11674v2/Framework.png"
+  }
+]

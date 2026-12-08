@@ -71,13 +71,17 @@ and publications.md have been replaced by generated HTML.
 
 Publication status, author ordering, and links are based on public paper,
 publisher, conference, and university records, retained in
-**site/publications.json**, supplemented by the owner's 2026-12-07 CV and
-acceptance confirmation. Preprints and manuscripts under review are marked
-explicitly. Manuscripts without public URLs are displayed without invented
-paper or code links. START++ links to
+**site/publications.json**, supplemented by the owner's CV, acceptance
+confirmation, and follow-up instructions. Manuscripts in submission or under
+review have been removed from the current publication list. The public survey
+is labelled explicitly as a preprint. START++ links to
 its university publication record until a primary paper URL is verified.
 
-Paper image provenance is recorded in **site/asset_sources.json**.
+All 15 listed papers have original research figures. Frameworks are preferred;
+surveys use a development timeline or research roadmap. Source provenance,
+image checksums, and supplied-PDF figure locations are recorded in
+**site/asset_sources.json** and **docs/figure-selection.json**. Full private
+proof PDFs are not included in the website repository.
 School logo provenance is recorded in **site/affiliation_sources.json**.
 CSS and JavaScript URLs include content hashes to refresh stale browser caches.
 See **THIRD_PARTY_NOTICES.md** for design, font, and image attribution.

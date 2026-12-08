@@ -1,5 +1,39 @@
 # Preview and validation
 
+## Latest framework figures and profile update (2026-12-08)
+
+The current main-site publication list contains 15 papers and 6 selected papers.
+Submission/review-stage manuscripts and their corresponding main-site news are
+removed at the owner's request. All remaining previews use original figures:
+12 complete framework figures, 1 original analytical method diagram (SVC), and
+2 survey development/roadmap diagrams. No typographic paper covers remain.
+
+Duala and ALOFT now use their original Figure 3 frameworks. START++ uses Figure 2
+from PDF page 53 (paper page 8) of the supplied proof bundle, including the matrix
+regularization module. DCON uses the full embedded Figure 2 from page 3 of the
+supplied published paper. MEDU's framework is rendered from its open-access PDF.
+Only extracted figures are published; complete supplied PDFs are not uploaded.
+The multimodal survey uses its authors' timeline, while the business survey uses
+its original roadmap of challenges and future directions. Figure numbers, source
+URLs/files, PDF checksums, and extraction details are in site/asset_sources.json.
+
+Chinese position labels are 毓秀博士后; English remains Postdoctoral Researcher.
+The contact icon and service contact use guojintao@nju.edu.cn.
+
+The generator validates 15 paper figures, source hashes, local files, and anchors.
+Browser checks passed all five main routes at 375, 768, and 1440px without overflow.
+All 15 preview frames remain 176 × 118px. Phone navigation and updated filters
+passed: All 15, Brain Decoding 1, Large Multimodal Models 4, Domain Generalization
+12 (topics overlap). Browser error log was empty. Original NJU-BrainDecoding and
+unrelated repository paths are preserved.
+
+- [Desktop framework previews](frameworks-desktop.jpg)
+- [Phone framework previews](frameworks-mobile.jpg)
+- [Figure selections](figure-selection.json)
+- [Layout and filter checks](framework-layout-checks.json)
+
+Earlier validation records below refer to preceding revisions.
+
 ## Contact and profile icons
 
 Email, Google Scholar, and GitHub are now three local SVG icon links. Each has

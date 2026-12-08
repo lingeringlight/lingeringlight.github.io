@@ -1,0 +1,107 @@
+{
+  "layouts": [
+    {
+      "overflow": false,
+      "route": "/",
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "route": "/publications/",
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "route": "/projects/",
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "route": "/service/",
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "route": "/certificates/",
+      "width": 375
+    },
+    {
+      "overflow": false,
+      "route": "/",
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "route": "/publications/",
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "route": "/projects/",
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "route": "/service/",
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "route": "/certificates/",
+      "width": 768
+    },
+    {
+      "overflow": false,
+      "route": "/",
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "route": "/publications/",
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "route": "/projects/",
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "route": "/service/",
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "route": "/certificates/",
+      "width": 1440
+    }
+  ],
+  "filters": [
+    {
+      "filter": "Brain Decoding",
+      "status": "1 of 15 publications"
+    },
+    {
+      "filter": "Large Multimodal Models",
+      "status": "4 of 15 publications"
+    },
+    {
+      "filter": "Domain Generalization",
+      "status": "12 of 15 publications"
+    },
+    {
+      "filter": "All research",
+      "status": "15 of 15 publications"
+    }
+  ],
+  "papers": 15,
+  "selected": 6,
+  "figureFrame": [
+    176,
+    118
+  ],
+  "manuscriptsUnderReviewDisplayed": 0,
+  "mail": "mailto:guojintao@nju.edu.cn",
+  "positionCn": "毓秀博士后",
+  "positionEn": "Postdoctoral Researcher"
+}

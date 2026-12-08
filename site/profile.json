@@ -2,17 +2,17 @@
   "name": "Jintao Guo",
   "name_cn": "郭金涛",
   "position": "Postdoctoral Researcher",
-  "position_cn": "博士后",
+  "position_cn": "毓秀博士后",
   "department": "School of Computer Science",
   "department_url": "https://cs.nju.edu.cn/",
   "affiliation": "Nanjing University",
   "affiliation_url": "https://www.nju.edu.cn/",
-  "email": "guojintao@smail.nju.edu.cn",
+  "email": "guojintao@nju.edu.cn",
   "scholar": "https://scholar.google.com/citations?user=K4lrdKc_YLUC",
   "github": "https://github.com/lingeringlight",
   "photo": "jintao_p6.jpg",
   "url": "https://lingeringlight.github.io",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "description": "Jintao Guo is a Postdoctoral Researcher at Nanjing University, working on brain decoding, large multimodal models, and domain generalization.",
   "interests": [
     {
@@ -36,7 +36,7 @@
       "period": "2026–Present",
       "role": "Postdoctoral Researcher",
       "institution": "Nanjing University",
-      "detail": "School of Computer Science · 南京大学计算机学院博士后",
+      "detail": "School of Computer Science · 南京大学计算机学院毓秀博士后",
       "logos": [
         {
           "path": "assets/images/education/nju.svg",
@@ -132,26 +132,6 @@
         {
           "text": "Postdoctoral Researcher",
           "kind": "strong"
-        }
-      ]
-    },
-
-    {
-      "date": "May, 2026",
-      "text": "StableMind, our work on source-free cross-subject fMRI decoding, is available on arXiv.",
-      "url": "https://arxiv.org/abs/2605.02586",
-      "emphasis": [
-        {
-          "text": "StableMind",
-          "kind": "strong"
-        },
-        {
-          "text": "source-free cross-subject fMRI decoding",
-          "kind": "strong"
-        },
-        {
-          "text": "arXiv",
-          "kind": "venue"
         }
       ]
     },

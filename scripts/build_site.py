@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parents[1]
 SELECTED = (
-    "stablemind", "duala", "start-plus-plus", "unified-multimodal-survey",
+    "duala", "start-plus-plus", "unified-multimodal-survey",
     "start", "seta", "aloft",
 )
 PAPER_NAMES = {
@@ -164,7 +164,14 @@ def load_content() -> tuple[dict, list[dict], dict]:
             continue
         path = local_file(asset["path"], f"{pid} image")
         text_field(asset, "alt", f"{pid} image")
-        check_url(text_field(asset, "source_url", pid), f"{pid} image source")
+        if asset.get("source_url"):
+            check_url(asset["source_url"], f"{pid} image source")
+        else:
+            require(asset.get("source_kind") == "owner-provided-pdf",
+                    f"{pid}: missing original figure source")
+            text_field(asset, "source_file", f"{pid} source PDF")
+            require(re.fullmatch(r"[0-9a-f]{64}", asset.get("source_pdf_sha256", "")) is not None,
+                    f"{pid}: missing source PDF checksum")
         if "sha256" in asset:
             require(hashlib.sha256(path.read_bytes()).hexdigest() == asset["sha256"],
                     f"{pid}: image differs from the recorded source")
